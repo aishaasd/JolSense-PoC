@@ -1,0 +1,2201 @@
+[
+  {
+    "assessment_local_time": "2025-01-05T12:00",
+    "candidate_routes": [
+      {
+        "assumption": "passable but sustained high engine load stipulated",
+        "assumption_source": "constructed scenario",
+        "base_minutes": 10.356666666666666,
+        "distance_km": 7.1293999999999995,
+        "road_case": "free_high",
+        "route_id": "R1",
+        "speed_data_sources": [
+          "lua profile"
+        ]
+      },
+      {
+        "assumption": "passable, maintained/sheltered by scenario assumption",
+        "assumption_source": "constructed scenario",
+        "base_minutes": 11.610000000000001,
+        "distance_km": 7.4523,
+        "road_case": "free",
+        "route_id": "R2",
+        "speed_data_sources": [
+          "lua profile"
+        ]
+      }
+    ],
+    "requested_coordinates": [
+      [
+        71.41,
+        51.095
+      ],
+      [
+        71.43,
+        51.15
+      ]
+    ],
+    "route_set": "expo_centre",
+    "scenario_id": "S01",
+    "snapped_coordinates": [
+      [
+        71.409892,
+        51.095017
+      ],
+      [
+        71.429751,
+        51.149753
+      ]
+    ],
+    "split": "main",
+    "telemetry": {
+      "coolant_c": 30.0,
+      "coolant_max_c": 31.0,
+      "coolant_min_c": 29.0,
+      "end": "0 days 07:17:30.656000",
+      "file": "2017-07-05_Seat_Leon_RT_S_Stau.csv",
+      "file_sha256": "250e9ff68162cdc2dc22e0037fed3886bcee82f89d0899a778fdcaf74853db33",
+      "recording_date": "2017-07-05",
+      "rpm_median": 933.0,
+      "samples": 336,
+      "speed_kmh_median": 8.0,
+      "start": "0 days 07:17:00.805000",
+      "state": "cold",
+      "window_index": 1
+    },
+    "weather": {
+      "date": "2025-01-05",
+      "precipitation": 0.0,
+      "snowfall": 0.0,
+      "temperature_2m": -6.9,
+      "time": "2025-01-05T12:00",
+      "wind_gusts_10m": 26.6
+    },
+    "weather_regime": "dry"
+  },
+  {
+    "assessment_local_time": "2025-01-06T12:00",
+    "candidate_routes": [
+      {
+        "assumption": "passable but sustained high engine load stipulated",
+        "assumption_source": "constructed scenario",
+        "base_minutes": 15.388333333333332,
+        "distance_km": 12.6176,
+        "road_case": "free_high",
+        "route_id": "R1",
+        "speed_data_sources": [
+          "lua profile"
+        ]
+      },
+      {
+        "assumption": "passable, maintained/sheltered by scenario assumption",
+        "assumption_source": "constructed scenario",
+        "base_minutes": 15.698333333333332,
+        "distance_km": 12.0417,
+        "road_case": "free",
+        "route_id": "R2",
+        "speed_data_sources": [
+          "lua profile"
+        ]
+      }
+    ],
+    "requested_coordinates": [
+      [
+        71.365,
+        51.139
+      ],
+      [
+        71.51,
+        51.143
+      ]
+    ],
+    "route_set": "west_east",
+    "scenario_id": "S02",
+    "snapped_coordinates": [
+      [
+        71.36503,
+        51.138996
+      ],
+      [
+        71.510259,
+        51.143272
+      ]
+    ],
+    "split": "main",
+    "telemetry": {
+      "coolant_c": 84.0,
+      "coolant_max_c": 86.0,
+      "coolant_min_c": 81.0,
+      "end": "0 days 19:26:19.602000",
+      "file": "2017-07-05_Seat_Leon_S_KA_Normal.csv",
+      "file_sha256": "05c0bf00c667372a63092eb76b616870d6c1f7fdc13e9b11ff28981d9be915fe",
+      "recording_date": "2017-07-05",
+      "rpm_median": 1781.0,
+      "samples": 342,
+      "speed_kmh_median": 105.0,
+      "start": "0 days 19:25:49.751000",
+      "state": "warm",
+      "window_index": 17
+    },
+    "weather": {
+      "date": "2025-01-06",
+      "precipitation": 0.0,
+      "snowfall": 0.0,
+      "temperature_2m": -5.7,
+      "time": "2025-01-06T12:00",
+      "wind_gusts_10m": 26.3
+    },
+    "weather_regime": "dry"
+  },
+  {
+    "assessment_local_time": "2025-01-11T12:00",
+    "candidate_routes": [
+      {
+        "assumption": "passable, maintained/sheltered by scenario assumption",
+        "assumption_source": "constructed scenario",
+        "base_minutes": 15.236666666666668,
+        "distance_km": 10.9645,
+        "road_case": "free",
+        "route_id": "R1",
+        "speed_data_sources": [
+          "lua profile"
+        ]
+      },
+      {
+        "assumption": "passable but sustained high engine load stipulated",
+        "assumption_source": "constructed scenario",
+        "base_minutes": 16.358333333333334,
+        "distance_km": 12.5825,
+        "road_case": "free_high",
+        "route_id": "R2",
+        "speed_data_sources": [
+          "lua profile"
+        ]
+      }
+    ],
+    "requested_coordinates": [
+      [
+        71.43,
+        51.12
+      ],
+      [
+        71.46,
+        51.18
+      ]
+    ],
+    "route_set": "south_north",
+    "scenario_id": "S03",
+    "snapped_coordinates": [
+      [
+        71.430526,
+        51.120011
+      ],
+      [
+        71.460748,
+        51.180206
+      ]
+    ],
+    "split": "main",
+    "telemetry": {
+      "coolant_c": 28.0,
+      "coolant_max_c": 29.0,
+      "coolant_min_c": 28.0,
+      "end": "0 days 08:38:58.493000",
+      "file": "2017-07-06_Seat_Leon_KA_KA_Normal.csv",
+      "file_sha256": "cd17fb8cc8b811ad9404e5e6838ab041b675645662a76c116e2b8c757f97d9ca",
+      "recording_date": "2017-07-06",
+      "rpm_median": 932.0,
+      "samples": 332,
+      "speed_kmh_median": 3.0,
+      "start": "0 days 08:38:28.583000",
+      "state": "cold",
+      "window_index": 1
+    },
+    "weather": {
+      "date": "2025-01-11",
+      "precipitation": 0.0,
+      "snowfall": 0.0,
+      "temperature_2m": -8.6,
+      "time": "2025-01-11T12:00",
+      "wind_gusts_10m": 16.6
+    },
+    "weather_regime": "dry"
+  },
+  {
+    "assessment_local_time": "2025-01-12T12:00",
+    "candidate_routes": [
+      {
+        "assumption": "full closure and detour required",
+        "assumption_source": "constructed scenario",
+        "base_minutes": 17.061666666666667,
+        "distance_km": 12.2132,
+        "road_case": "closure",
+        "route_id": "R1",
+        "speed_data_sources": [
+          "lua profile"
+        ]
+      },
+      {
+        "assumption": "passable, maintained/sheltered by scenario assumption",
+        "assumption_source": "constructed scenario",
+        "base_minutes": 18.53166666666667,
+        "distance_km": 13.9167,
+        "road_case": "free",
+        "route_id": "R2",
+        "speed_data_sources": [
+          "lua profile"
+        ]
+      }
+    ],
+    "requested_coordinates": [
+      [
+        71.397,
+        51.159
+      ],
+      [
+        71.494,
+        51.107
+      ]
+    ],
+    "route_set": "cross_city",
+    "scenario_id": "S04",
+    "snapped_coordinates": [
+      [
+        71.396388,
+        51.159036
+      ],
+      [
+        71.493963,
+        51.107006
+      ]
+    ],
+    "split": "main",
+    "telemetry": {
+      "coolant_c": 81.0,
+      "coolant_max_c": 83.0,
+      "coolant_min_c": 79.0,
+      "end": "0 days 19:05:28.755000",
+      "file": "2017-07-06_Seat_Leon_KA_RT_Normal.csv",
+      "file_sha256": "b5576f78fe97b19651510b8e23c75454da01da09a6101dd167762b48fbb3a95a",
+      "recording_date": "2017-07-06",
+      "rpm_median": 1383.0,
+      "samples": 351,
+      "speed_kmh_median": 82.0,
+      "start": "0 days 19:04:58.845000",
+      "state": "warm",
+      "window_index": 21
+    },
+    "weather": {
+      "date": "2025-01-12",
+      "precipitation": 0.0,
+      "snowfall": 0.0,
+      "temperature_2m": -10.4,
+      "time": "2025-01-12T12:00",
+      "wind_gusts_10m": 10.8
+    },
+    "weather_regime": "dry"
+  },
+  {
+    "assessment_local_time": "2025-01-13T12:00",
+    "candidate_routes": [
+      {
+        "assumption": "stop-and-go traffic and repeated acceleration",
+        "assumption_source": "constructed scenario",
+        "base_minutes": 14.975,
+        "distance_km": 9.5172,
+        "road_case": "stopgo_mod",
+        "route_id": "R1",
+        "speed_data_sources": [
+          "lua profile"
+        ]
+      },
+      {
+        "assumption": "passable, maintained/sheltered by scenario assumption",
+        "assumption_source": "constructed scenario",
+        "base_minutes": 15.685,
+        "distance_km": 10.4357,
+        "road_case": "free",
+        "route_id": "R2",
+        "speed_data_sources": [
+          "lua profile"
+        ]
+      }
+    ],
+    "requested_coordinates": [
+      [
+        71.386,
+        51.126
+      ],
+      [
+        71.463,
+        51.164
+      ]
+    ],
+    "route_set": "west_centre",
+    "scenario_id": "S05",
+    "snapped_coordinates": [
+      [
+        71.385968,
+        51.125893
+      ],
+      [
+        71.462725,
+        51.163794
+      ]
+    ],
+    "split": "main",
+    "telemetry": {
+      "coolant_c": 32.0,
+      "coolant_max_c": 33.0,
+      "coolant_min_c": 31.0,
+      "end": "0 days 07:23:42.219000",
+      "file": "2017-07-07_Seat_Leon_RT_S_Normal.csv",
+      "file_sha256": "68d8cb01bb89f385cc279f09ecaeb642d5916655c2d588d56ad57f625bf8cf8d",
+      "recording_date": "2017-07-07",
+      "rpm_median": 920.0,
+      "samples": 268,
+      "speed_kmh_median": 0.0,
+      "start": "0 days 07:23:18.519000",
+      "state": "cold",
+      "window_index": 0
+    },
+    "weather": {
+      "date": "2025-01-13",
+      "precipitation": 0.0,
+      "snowfall": 0.0,
+      "temperature_2m": -10.8,
+      "time": "2025-01-13T12:00",
+      "wind_gusts_10m": 10.4
+    },
+    "weather_regime": "dry"
+  },
+  {
+    "assessment_local_time": "2025-01-14T12:00",
+    "candidate_routes": [
+      {
+        "assumption": "potholes and uneven pavement, passable",
+        "assumption_source": "constructed scenario",
+        "base_minutes": 19.15666666666667,
+        "distance_km": 14.9162,
+        "road_case": "potholes",
+        "route_id": "R1",
+        "speed_data_sources": [
+          "lua profile"
+        ]
+      },
+      {
+        "assumption": "passable, maintained/sheltered by scenario assumption",
+        "assumption_source": "constructed scenario",
+        "base_minutes": 19.485,
+        "distance_km": 15.002799999999999,
+        "road_case": "free",
+        "route_id": "R2",
+        "speed_data_sources": [
+          "lua profile"
+        ]
+      }
+    ],
+    "requested_coordinates": [
+      [
+        71.41,
+        51.179
+      ],
+      [
+        71.457,
+        51.092
+      ]
+    ],
+    "route_set": "north_south",
+    "scenario_id": "S06",
+    "snapped_coordinates": [
+      [
+        71.410006,
+        51.178981
+      ],
+      [
+        71.457183,
+        51.091883
+      ]
+    ],
+    "split": "main",
+    "telemetry": {
+      "coolant_c": 81.0,
+      "coolant_max_c": 82.0,
+      "coolant_min_c": 80.0,
+      "end": "0 days 19:27:57.131000",
+      "file": "2017-07-07_Seat_Leon_S_RT_Normal.csv",
+      "file_sha256": "8ed3d94a9a0fb3e639162a628f3357f27beb18ed2714c7fb1ffb69dc3079c151",
+      "recording_date": "2017-07-07",
+      "rpm_median": 1903.0,
+      "samples": 393,
+      "speed_kmh_median": 51.0,
+      "start": "0 days 19:27:27.280000",
+      "state": "warm",
+      "window_index": 6
+    },
+    "weather": {
+      "date": "2025-01-14",
+      "precipitation": 0.0,
+      "snowfall": 0.0,
+      "temperature_2m": -10.1,
+      "time": "2025-01-14T12:00",
+      "wind_gusts_10m": 16.2
+    },
+    "weather_regime": "dry"
+  },
+  {
+    "assessment_local_time": "2025-01-18T12:00",
+    "candidate_routes": [
+      {
+        "assumption": "passable but sustained high engine load stipulated",
+        "assumption_source": "constructed scenario",
+        "base_minutes": 16.995,
+        "distance_km": 12.231200000000001,
+        "road_case": "free_high",
+        "route_id": "R1",
+        "speed_data_sources": [
+          "lua profile"
+        ]
+      },
+      {
+        "assumption": "narrowed work-zone lanes, passable",
+        "assumption_source": "constructed scenario",
+        "base_minutes": 18.483333333333334,
+        "distance_km": 13.871,
+        "road_case": "work",
+        "route_id": "R2",
+        "speed_data_sources": [
+          "lua profile"
+        ]
+      }
+    ],
+    "requested_coordinates": [
+      [
+        71.41,
+        51.089
+      ],
+      [
+        71.501,
+        51.154
+      ]
+    ],
+    "route_set": "south_east",
+    "scenario_id": "S07",
+    "snapped_coordinates": [
+      [
+        71.409461,
+        51.089532
+      ],
+      [
+        71.500973,
+        51.153972
+      ]
+    ],
+    "split": "main",
+    "telemetry": {
+      "coolant_c": 24.0,
+      "coolant_max_c": 24.0,
+      "coolant_min_c": 24.0,
+      "end": "0 days 08:25:00.075000",
+      "file": "2017-07-11_Seat_Leon_KA_KA_Stau.csv",
+      "file_sha256": "7231d4e988a4866096071270cdb91d287b97c00ffad679a14d7e54b5650fc778",
+      "recording_date": "2017-07-11",
+      "rpm_median": 893.0,
+      "samples": 364,
+      "speed_kmh_median": 0.0,
+      "start": "0 days 08:24:30.107000",
+      "state": "cold",
+      "window_index": 0
+    },
+    "weather": {
+      "date": "2025-01-18",
+      "precipitation": 0.0,
+      "snowfall": 0.0,
+      "temperature_2m": -8.7,
+      "time": "2025-01-18T12:00",
+      "wind_gusts_10m": 23.0
+    },
+    "weather_regime": "dry"
+  },
+  {
+    "assessment_local_time": "2025-01-19T12:00",
+    "candidate_routes": [
+      {
+        "assumption": "passable, maintained/sheltered by scenario assumption",
+        "assumption_source": "constructed scenario",
+        "base_minutes": 15.738333333333333,
+        "distance_km": 11.222100000000001,
+        "road_case": "free",
+        "route_id": "R1",
+        "speed_data_sources": [
+          "lua profile"
+        ]
+      },
+      {
+        "assumption": "stalled vehicle, passage maintained",
+        "assumption_source": "constructed scenario",
+        "base_minutes": 17.081666666666667,
+        "distance_km": 12.5969,
+        "road_case": "incident",
+        "route_id": "R2",
+        "speed_data_sources": [
+          "lua profile"
+        ]
+      }
+    ],
+    "requested_coordinates": [
+      [
+        71.452,
+        51.185
+      ],
+      [
+        71.514,
+        51.119
+      ]
+    ],
+    "route_set": "north_east",
+    "scenario_id": "S08",
+    "snapped_coordinates": [
+      [
+        71.451435,
+        51.18502
+      ],
+      [
+        71.514249,
+        51.118993
+      ]
+    ],
+    "split": "main",
+    "telemetry": {
+      "coolant_c": 90.0,
+      "coolant_max_c": 90.0,
+      "coolant_min_c": 90.0,
+      "end": "0 days 08:57:35.762000",
+      "file": "2017-07-10_Seat_Leon_KA_KA_Stau.csv",
+      "file_sha256": "1b8b3e2253008e6a48f32342625476321006ecbd9f7d3d370156846a4292f42d",
+      "recording_date": "2017-07-10",
+      "rpm_median": 903.0,
+      "samples": 330,
+      "speed_kmh_median": 8.0,
+      "start": "0 days 08:57:05.793000",
+      "state": "warm",
+      "window_index": 0
+    },
+    "weather": {
+      "date": "2025-01-19",
+      "precipitation": 0.0,
+      "snowfall": 0.0,
+      "temperature_2m": -6.2,
+      "time": "2025-01-19T12:00",
+      "wind_gusts_10m": 22.7
+    },
+    "weather_regime": "dry"
+  },
+  {
+    "assessment_local_time": "2025-01-02T02:00",
+    "candidate_routes": [
+      {
+        "assumption": "untreated passable snow and sustained high-load requirement",
+        "assumption_source": "constructed scenario",
+        "base_minutes": 14.653333333333334,
+        "distance_km": 9.5686,
+        "road_case": "snow_high",
+        "route_id": "R1",
+        "speed_data_sources": [
+          "lua profile"
+        ]
+      },
+      {
+        "assumption": "passable, maintained/sheltered by scenario assumption",
+        "assumption_source": "constructed scenario",
+        "base_minutes": 15.22,
+        "distance_km": 9.6402,
+        "road_case": "free",
+        "route_id": "R2",
+        "speed_data_sources": [
+          "lua profile"
+        ]
+      }
+    ],
+    "requested_coordinates": [
+      [
+        71.487,
+        51.14
+      ],
+      [
+        71.384,
+        51.155
+      ]
+    ],
+    "route_set": "central_west",
+    "scenario_id": "S09",
+    "snapped_coordinates": [
+      [
+        71.486082,
+        51.139755
+      ],
+      [
+        71.383895,
+        51.155043
+      ]
+    ],
+    "split": "main",
+    "telemetry": {
+      "coolant_c": 40.0,
+      "coolant_max_c": 41.0,
+      "coolant_min_c": 40.0,
+      "end": "0 days 13:42:04.810000",
+      "file": "2017-07-11_Seat_Leon_KA_S_Normal.csv",
+      "file_sha256": "a55456c3a7e474789c4882a204f76cb42010935fad77268f73dca11af9e45a08",
+      "recording_date": "2017-07-11",
+      "rpm_median": 938.0,
+      "samples": 295,
+      "speed_kmh_median": 2.0,
+      "start": "0 days 13:41:40.611000",
+      "state": "cold",
+      "window_index": 0
+    },
+    "weather": {
+      "date": "2025-01-02",
+      "precipitation": 0.7,
+      "snowfall": 0.49,
+      "temperature_2m": -6.0,
+      "time": "2025-01-02T02:00",
+      "wind_gusts_10m": 54.0
+    },
+    "weather_regime": "snow"
+  },
+  {
+    "assessment_local_time": "2025-01-08T00:00",
+    "candidate_routes": [
+      {
+        "assumption": "untreated, snow-affected but passable surface",
+        "assumption_source": "constructed scenario",
+        "base_minutes": 10.356666666666666,
+        "distance_km": 7.1293999999999995,
+        "road_case": "snow",
+        "route_id": "R1",
+        "speed_data_sources": [
+          "lua profile"
+        ]
+      },
+      {
+        "assumption": "passable, maintained/sheltered by scenario assumption",
+        "assumption_source": "constructed scenario",
+        "base_minutes": 11.610000000000001,
+        "distance_km": 7.4523,
+        "road_case": "free",
+        "route_id": "R2",
+        "speed_data_sources": [
+          "lua profile"
+        ]
+      }
+    ],
+    "requested_coordinates": [
+      [
+        71.41,
+        51.095
+      ],
+      [
+        71.43,
+        51.15
+      ]
+    ],
+    "route_set": "expo_centre",
+    "scenario_id": "S10",
+    "snapped_coordinates": [
+      [
+        71.409892,
+        51.095017
+      ],
+      [
+        71.429751,
+        51.149753
+      ]
+    ],
+    "split": "main",
+    "telemetry": {
+      "coolant_c": 83.0,
+      "coolant_max_c": 85.0,
+      "coolant_min_c": 80.0,
+      "end": "0 days 18:38:36.489000",
+      "file": "2017-07-11_Seat_Leon_S_RT_Frei.csv",
+      "file_sha256": "baa25202b16d2712398531a004dfbdf9bcc9b82503627cb410599730942c6eeb",
+      "recording_date": "2017-07-11",
+      "rpm_median": 1345.0,
+      "samples": 353,
+      "speed_kmh_median": 32.0,
+      "start": "0 days 18:38:06.607000",
+      "state": "warm",
+      "window_index": 8
+    },
+    "weather": {
+      "date": "2025-01-08",
+      "precipitation": 0.7,
+      "snowfall": 0.49,
+      "temperature_2m": -4.1,
+      "time": "2025-01-08T00:00",
+      "wind_gusts_10m": 25.6
+    },
+    "weather_regime": "snow"
+  },
+  {
+    "assessment_local_time": "2025-01-07T23:00",
+    "candidate_routes": [
+      {
+        "assumption": "passable but sustained high engine load stipulated",
+        "assumption_source": "constructed scenario",
+        "base_minutes": 17.061666666666667,
+        "distance_km": 12.2132,
+        "road_case": "free_high",
+        "route_id": "R1",
+        "speed_data_sources": [
+          "lua profile"
+        ]
+      },
+      {
+        "assumption": "untreated, snow-affected but passable surface",
+        "assumption_source": "constructed scenario",
+        "base_minutes": 18.53166666666667,
+        "distance_km": 13.9167,
+        "road_case": "snow",
+        "route_id": "R2",
+        "speed_data_sources": [
+          "lua profile"
+        ]
+      }
+    ],
+    "requested_coordinates": [
+      [
+        71.397,
+        51.159
+      ],
+      [
+        71.494,
+        51.107
+      ]
+    ],
+    "route_set": "cross_city",
+    "scenario_id": "S11",
+    "snapped_coordinates": [
+      [
+        71.396388,
+        51.159036
+      ],
+      [
+        71.493963,
+        51.107006
+      ]
+    ],
+    "split": "main",
+    "telemetry": {
+      "coolant_c": 31.0,
+      "coolant_max_c": 31.0,
+      "coolant_min_c": 30.0,
+      "end": "0 days 07:22:55.841000",
+      "file": "2017-07-12_Seat_Leon_RT_S_Normal.csv",
+      "file_sha256": "5a69e2d5717ab6de5f8f15fbcc54df64bb927d904b29f99c68da2062e9d5733d",
+      "recording_date": "2017-07-12",
+      "rpm_median": 1191.0,
+      "samples": 299,
+      "speed_kmh_median": 10.0,
+      "start": "0 days 07:22:28.841000",
+      "state": "cold",
+      "window_index": 0
+    },
+    "weather": {
+      "date": "2025-01-07",
+      "precipitation": 0.6,
+      "snowfall": 0.42,
+      "temperature_2m": -3.8,
+      "time": "2025-01-07T23:00",
+      "wind_gusts_10m": 23.0
+    },
+    "weather_regime": "snow"
+  },
+  {
+    "assessment_local_time": "2025-01-20T18:00",
+    "candidate_routes": [
+      {
+        "assumption": "case stipulates impassable black ice",
+        "assumption_source": "constructed scenario",
+        "base_minutes": 15.388333333333332,
+        "distance_km": 12.6176,
+        "road_case": "ice_block",
+        "route_id": "R1",
+        "speed_data_sources": [
+          "lua profile"
+        ]
+      },
+      {
+        "assumption": "passable, maintained/sheltered by scenario assumption",
+        "assumption_source": "constructed scenario",
+        "base_minutes": 15.698333333333332,
+        "distance_km": 12.0417,
+        "road_case": "free",
+        "route_id": "R2",
+        "speed_data_sources": [
+          "lua profile"
+        ]
+      }
+    ],
+    "requested_coordinates": [
+      [
+        71.365,
+        51.139
+      ],
+      [
+        71.51,
+        51.143
+      ]
+    ],
+    "route_set": "west_east",
+    "scenario_id": "S12",
+    "snapped_coordinates": [
+      [
+        71.36503,
+        51.138996
+      ],
+      [
+        71.510259,
+        51.143272
+      ]
+    ],
+    "split": "main",
+    "telemetry": {
+      "coolant_c": 82.0,
+      "coolant_max_c": 84.0,
+      "coolant_min_c": 80.0,
+      "end": "0 days 19:08:44.652000",
+      "file": "2017-07-12_Seat_Leon_S_RT_Normal.csv",
+      "file_sha256": "1ce416298e154a8588bbe1fe55bbb3c143ed48d53272b41e6e40ba976c31b060",
+      "recording_date": "2017-07-12",
+      "rpm_median": 1615.0,
+      "samples": 389,
+      "speed_kmh_median": 95.0,
+      "start": "0 days 19:08:14.712000",
+      "state": "warm",
+      "window_index": 16
+    },
+    "weather": {
+      "date": "2025-01-20",
+      "precipitation": 0.4,
+      "snowfall": 0.28,
+      "temperature_2m": -1.7,
+      "time": "2025-01-20T18:00",
+      "wind_gusts_10m": 41.4
+    },
+    "weather_regime": "snow"
+  },
+  {
+    "assessment_local_time": "2025-01-21T16:00",
+    "candidate_routes": [
+      {
+        "assumption": "passable with moderate, avoidable load",
+        "assumption_source": "constructed scenario",
+        "base_minutes": 19.15666666666667,
+        "distance_km": 14.9162,
+        "road_case": "free_mod",
+        "route_id": "R1",
+        "speed_data_sources": [
+          "lua profile"
+        ]
+      },
+      {
+        "assumption": "passable, maintained/sheltered by scenario assumption",
+        "assumption_source": "constructed scenario",
+        "base_minutes": 19.485,
+        "distance_km": 15.002799999999999,
+        "road_case": "free",
+        "route_id": "R2",
+        "speed_data_sources": [
+          "lua profile"
+        ]
+      }
+    ],
+    "requested_coordinates": [
+      [
+        71.41,
+        51.179
+      ],
+      [
+        71.457,
+        51.092
+      ]
+    ],
+    "route_set": "north_south",
+    "scenario_id": "S13",
+    "snapped_coordinates": [
+      [
+        71.410006,
+        51.178981
+      ],
+      [
+        71.457183,
+        51.091883
+      ]
+    ],
+    "split": "main",
+    "telemetry": {
+      "coolant_c": 31.5,
+      "coolant_max_c": 32.0,
+      "coolant_min_c": 30.0,
+      "end": "0 days 19:29:22.962000",
+      "file": "2017-07-13_Seat_Leon_KA_KA_Normal.csv",
+      "file_sha256": "ed0337f4fcc9f5e18878b02aef92c0901ce36b545528bfd10307a3f0bc8825ed",
+      "recording_date": "2017-07-13",
+      "rpm_median": 941.0,
+      "samples": 296,
+      "speed_kmh_median": 0.0,
+      "start": "0 days 19:28:58.363000",
+      "state": "cold",
+      "window_index": 0
+    },
+    "weather": {
+      "date": "2025-01-21",
+      "precipitation": 0.4,
+      "snowfall": 0.28,
+      "temperature_2m": -2.3,
+      "time": "2025-01-21T16:00",
+      "wind_gusts_10m": 59.0
+    },
+    "weather_regime": "snow"
+  },
+  {
+    "assessment_local_time": "2025-01-29T16:00",
+    "candidate_routes": [
+      {
+        "assumption": "passable, maintained/sheltered by scenario assumption",
+        "assumption_source": "constructed scenario",
+        "base_minutes": 15.236666666666668,
+        "distance_km": 10.9645,
+        "road_case": "free",
+        "route_id": "R1",
+        "speed_data_sources": [
+          "lua profile"
+        ]
+      },
+      {
+        "assumption": "untreated, snow-affected but passable surface",
+        "assumption_source": "constructed scenario",
+        "base_minutes": 16.358333333333334,
+        "distance_km": 12.5825,
+        "road_case": "snow",
+        "route_id": "R2",
+        "speed_data_sources": [
+          "lua profile"
+        ]
+      }
+    ],
+    "requested_coordinates": [
+      [
+        71.43,
+        51.12
+      ],
+      [
+        71.46,
+        51.18
+      ]
+    ],
+    "route_set": "south_north",
+    "scenario_id": "S14",
+    "snapped_coordinates": [
+      [
+        71.430526,
+        51.120011
+      ],
+      [
+        71.460748,
+        51.180206
+      ]
+    ],
+    "split": "main",
+    "telemetry": {
+      "coolant_c": 80.0,
+      "coolant_max_c": 80.0,
+      "coolant_min_c": 80.0,
+      "end": "0 days 18:20:37.228000",
+      "file": "2017-07-14_Seat_Leon_KA_RT_Normal.csv",
+      "file_sha256": "0b32ac66ac749e76ed4739b4241c036b6ac8d346bf4e8ab010cb038d6cba1f74",
+      "recording_date": "2017-07-14",
+      "rpm_median": 900.0,
+      "samples": 132,
+      "speed_kmh_median": 7.0,
+      "start": "0 days 18:20:07.316000",
+      "state": "warm",
+      "window_index": 26
+    },
+    "weather": {
+      "date": "2025-01-29",
+      "precipitation": 0.4,
+      "snowfall": 0.28,
+      "temperature_2m": -4.7,
+      "time": "2025-01-29T16:00",
+      "wind_gusts_10m": 31.0
+    },
+    "weather_regime": "snow"
+  },
+  {
+    "assessment_local_time": "2025-02-01T10:00",
+    "candidate_routes": [
+      {
+        "assumption": "passable but sustained high engine load stipulated",
+        "assumption_source": "constructed scenario",
+        "base_minutes": 14.975,
+        "distance_km": 9.5172,
+        "road_case": "free_high",
+        "route_id": "R1",
+        "speed_data_sources": [
+          "lua profile"
+        ]
+      },
+      {
+        "assumption": "visibility reduced by blowing snow, passage maintained",
+        "assumption_source": "constructed scenario",
+        "base_minutes": 15.685,
+        "distance_km": 10.4357,
+        "road_case": "lowvis",
+        "route_id": "R2",
+        "speed_data_sources": [
+          "lua profile"
+        ]
+      }
+    ],
+    "requested_coordinates": [
+      [
+        71.386,
+        51.126
+      ],
+      [
+        71.463,
+        51.164
+      ]
+    ],
+    "route_set": "west_centre",
+    "scenario_id": "S15",
+    "snapped_coordinates": [
+      [
+        71.385968,
+        51.125893
+      ],
+      [
+        71.462725,
+        51.163794
+      ]
+    ],
+    "split": "main",
+    "telemetry": {
+      "coolant_c": 22.0,
+      "coolant_max_c": 23.0,
+      "coolant_min_c": 22.0,
+      "end": "0 days 08:20:17.816000",
+      "file": "2017-07-14_Seat_Leon_KA_KA_Frei.csv",
+      "file_sha256": "a5430dbfad877991546d2a23322386a123100a883fc21e5fb5c30953525c3020",
+      "recording_date": "2017-07-14",
+      "rpm_median": 919.0,
+      "samples": 299,
+      "speed_kmh_median": 0.0,
+      "start": "0 days 08:19:51.385000",
+      "state": "cold",
+      "window_index": 0
+    },
+    "weather": {
+      "date": "2025-02-01",
+      "precipitation": 0.4,
+      "snowfall": 0.28,
+      "temperature_2m": -8.6,
+      "time": "2025-02-01T10:00",
+      "wind_gusts_10m": 38.9
+    },
+    "weather_regime": "snow"
+  },
+  {
+    "assessment_local_time": "2025-01-28T23:00",
+    "candidate_routes": [
+      {
+        "assumption": "full closure and detour required",
+        "assumption_source": "constructed scenario",
+        "base_minutes": 16.995,
+        "distance_km": 12.231200000000001,
+        "road_case": "closure",
+        "route_id": "R1",
+        "speed_data_sources": [
+          "lua profile"
+        ]
+      },
+      {
+        "assumption": "road debris blocks carriageway",
+        "assumption_source": "constructed scenario",
+        "base_minutes": 18.483333333333334,
+        "distance_km": 13.871,
+        "road_case": "debris_block",
+        "route_id": "R2",
+        "speed_data_sources": [
+          "lua profile"
+        ]
+      }
+    ],
+    "requested_coordinates": [
+      [
+        71.41,
+        51.089
+      ],
+      [
+        71.501,
+        51.154
+      ]
+    ],
+    "route_set": "south_east",
+    "scenario_id": "S16",
+    "snapped_coordinates": [
+      [
+        71.409461,
+        51.089532
+      ],
+      [
+        71.500973,
+        51.153972
+      ]
+    ],
+    "split": "main",
+    "telemetry": {
+      "coolant_c": 83.0,
+      "coolant_max_c": 85.0,
+      "coolant_min_c": 82.0,
+      "end": "0 days 07:29:24.565000",
+      "file": "2017-07-24_Seat_Leon_RT_KA_Normal.csv",
+      "file_sha256": "b3899b9507f512df9b7e2b7437b0f48a7c39e2d417040d4d0ef53a12906e757e",
+      "recording_date": "2017-07-24",
+      "rpm_median": 1373.0,
+      "samples": 371,
+      "speed_kmh_median": 81.0,
+      "start": "0 days 07:28:54.623000",
+      "state": "warm",
+      "window_index": 13
+    },
+    "weather": {
+      "date": "2025-01-28",
+      "precipitation": 0.3,
+      "snowfall": 0.21,
+      "temperature_2m": -9.5,
+      "time": "2025-01-28T23:00",
+      "wind_gusts_10m": 34.6
+    },
+    "weather_regime": "snow"
+  },
+  {
+    "assessment_local_time": "2025-01-22T04:00",
+    "candidate_routes": [
+      {
+        "assumption": "wind-exposed corridor with sustained high-load requirement",
+        "assumption_source": "constructed scenario",
+        "base_minutes": 15.738333333333333,
+        "distance_km": 11.222100000000001,
+        "road_case": "wind_high",
+        "route_id": "R1",
+        "speed_data_sources": [
+          "lua profile"
+        ]
+      },
+      {
+        "assumption": "passable, maintained/sheltered by scenario assumption",
+        "assumption_source": "constructed scenario",
+        "base_minutes": 17.081666666666667,
+        "distance_km": 12.5969,
+        "road_case": "free",
+        "route_id": "R2",
+        "speed_data_sources": [
+          "lua profile"
+        ]
+      }
+    ],
+    "requested_coordinates": [
+      [
+        71.452,
+        51.185
+      ],
+      [
+        71.514,
+        51.119
+      ]
+    ],
+    "route_set": "north_east",
+    "scenario_id": "S17",
+    "snapped_coordinates": [
+      [
+        71.451435,
+        51.18502
+      ],
+      [
+        71.514249,
+        51.118993
+      ]
+    ],
+    "split": "main",
+    "telemetry": {
+      "coolant_c": 29.0,
+      "coolant_max_c": 30.0,
+      "coolant_min_c": 29.0,
+      "end": "0 days 07:40:24.111000",
+      "file": "2017-07-26_Seat_Leon_RT_S_Stau.csv",
+      "file_sha256": "13116c2435977ea6beb1a8940650c9058a75198c81d97e2101f208375e11114c",
+      "recording_date": "2017-07-26",
+      "rpm_median": 935.0,
+      "samples": 336,
+      "speed_kmh_median": 3.0,
+      "start": "0 days 07:39:54.140000",
+      "state": "cold",
+      "window_index": 0
+    },
+    "weather": {
+      "date": "2025-01-22",
+      "precipitation": 0.1,
+      "snowfall": 0.07,
+      "temperature_2m": -12.0,
+      "time": "2025-01-22T04:00",
+      "wind_gusts_10m": 69.1
+    },
+    "weather_regime": "gust"
+  },
+  {
+    "assessment_local_time": "2025-02-13T12:00",
+    "candidate_routes": [
+      {
+        "assumption": "wind-exposed but passable corridor",
+        "assumption_source": "constructed scenario",
+        "base_minutes": 14.653333333333334,
+        "distance_km": 9.5686,
+        "road_case": "wind",
+        "route_id": "R1",
+        "speed_data_sources": [
+          "lua profile"
+        ]
+      },
+      {
+        "assumption": "passable, maintained/sheltered by scenario assumption",
+        "assumption_source": "constructed scenario",
+        "base_minutes": 15.22,
+        "distance_km": 9.6402,
+        "road_case": "free",
+        "route_id": "R2",
+        "speed_data_sources": [
+          "lua profile"
+        ]
+      }
+    ],
+    "requested_coordinates": [
+      [
+        71.487,
+        51.14
+      ],
+      [
+        71.384,
+        51.155
+      ]
+    ],
+    "route_set": "central_west",
+    "scenario_id": "S18",
+    "snapped_coordinates": [
+      [
+        71.486082,
+        51.139755
+      ],
+      [
+        71.383895,
+        51.155043
+      ]
+    ],
+    "split": "main",
+    "telemetry": {
+      "coolant_c": 84.0,
+      "coolant_max_c": 88.0,
+      "coolant_min_c": 79.0,
+      "end": "0 days 18:56:23.502000",
+      "file": "2017-07-26_Seat_Leon_S_KA_Normal.csv",
+      "file_sha256": "dd7c3add13da18e0232d4663a50ace98a3e0f1d7df6808a468c9ddeb6dbdd498",
+      "recording_date": "2017-07-26",
+      "rpm_median": 1759.0,
+      "samples": 333,
+      "speed_kmh_median": 104.0,
+      "start": "0 days 18:55:53.532000",
+      "state": "warm",
+      "window_index": 12
+    },
+    "weather": {
+      "date": "2025-02-13",
+      "precipitation": 0.0,
+      "snowfall": 0.0,
+      "temperature_2m": -6.4,
+      "time": "2025-02-13T12:00",
+      "wind_gusts_10m": 64.8
+    },
+    "weather_regime": "gust"
+  },
+  {
+    "assessment_local_time": "2025-01-03T10:00",
+    "candidate_routes": [
+      {
+        "assumption": "passable, maintained/sheltered by scenario assumption",
+        "assumption_source": "constructed scenario",
+        "base_minutes": 10.356666666666666,
+        "distance_km": 7.1293999999999995,
+        "road_case": "free",
+        "route_id": "R1",
+        "speed_data_sources": [
+          "lua profile"
+        ]
+      },
+      {
+        "assumption": "wind-exposed corridor with sustained high-load requirement",
+        "assumption_source": "constructed scenario",
+        "base_minutes": 11.610000000000001,
+        "distance_km": 7.4523,
+        "road_case": "wind_high",
+        "route_id": "R2",
+        "speed_data_sources": [
+          "lua profile"
+        ]
+      }
+    ],
+    "requested_coordinates": [
+      [
+        71.41,
+        51.095
+      ],
+      [
+        71.43,
+        51.15
+      ]
+    ],
+    "route_set": "expo_centre",
+    "scenario_id": "S19",
+    "snapped_coordinates": [
+      [
+        71.409892,
+        51.095017
+      ],
+      [
+        71.429751,
+        51.149753
+      ]
+    ],
+    "split": "main",
+    "telemetry": {
+      "coolant_c": 28.0,
+      "coolant_max_c": 29.0,
+      "coolant_min_c": 27.0,
+      "end": "0 days 21:11:48.508000",
+      "file": "2017-07-27_Seat_Leon_KA_KA_2_Normal.csv",
+      "file_sha256": "1bc325937e4421ab88f057a56272589aae1fb4859525b2f872a8e5386953f349",
+      "recording_date": "2017-07-27",
+      "rpm_median": 946.0,
+      "samples": 332,
+      "speed_kmh_median": 4.0,
+      "start": "0 days 21:11:18.596000",
+      "state": "cold",
+      "window_index": 0
+    },
+    "weather": {
+      "date": "2025-01-03",
+      "precipitation": 0.1,
+      "snowfall": 0.07,
+      "temperature_2m": -4.4,
+      "time": "2025-01-03T10:00",
+      "wind_gusts_10m": 60.1
+    },
+    "weather_regime": "gust"
+  },
+  {
+    "assessment_local_time": "2025-02-06T18:00",
+    "candidate_routes": [
+      {
+        "assumption": "malfunctioning traffic lights, passage maintained",
+        "assumption_source": "constructed scenario",
+        "base_minutes": 15.388333333333332,
+        "distance_km": 12.6176,
+        "road_case": "signal_fault",
+        "route_id": "R1",
+        "speed_data_sources": [
+          "lua profile"
+        ]
+      },
+      {
+        "assumption": "passable, maintained/sheltered by scenario assumption",
+        "assumption_source": "constructed scenario",
+        "base_minutes": 15.698333333333332,
+        "distance_km": 12.0417,
+        "road_case": "free",
+        "route_id": "R2",
+        "speed_data_sources": [
+          "lua profile"
+        ]
+      }
+    ],
+    "requested_coordinates": [
+      [
+        71.365,
+        51.139
+      ],
+      [
+        71.51,
+        51.143
+      ]
+    ],
+    "route_set": "west_east",
+    "scenario_id": "S20",
+    "snapped_coordinates": [
+      [
+        71.36503,
+        51.138996
+      ],
+      [
+        71.510259,
+        51.143272
+      ]
+    ],
+    "split": "main",
+    "telemetry": {
+      "coolant_c": 81.0,
+      "coolant_max_c": 82.0,
+      "coolant_min_c": 80.0,
+      "end": "0 days 08:52:56.409000",
+      "file": "2017-07-27_Seat_Leon_KA_KA_Normal.csv",
+      "file_sha256": "302e031a1cee3e0bd1849b901aa344ebc89bc28409183f20dbd2173c927d8471",
+      "recording_date": "2017-07-27",
+      "rpm_median": 1530.0,
+      "samples": 379,
+      "speed_kmh_median": 44.0,
+      "start": "0 days 08:52:26.529000",
+      "state": "warm",
+      "window_index": 18
+    },
+    "weather": {
+      "date": "2025-02-06",
+      "precipitation": 0.0,
+      "snowfall": 0.0,
+      "temperature_2m": -15.8,
+      "time": "2025-02-06T18:00",
+      "wind_gusts_10m": 51.1
+    },
+    "weather_regime": "gust"
+  },
+  {
+    "assessment_local_time": "2025-01-09T13:00",
+    "candidate_routes": [
+      {
+        "assumption": "passable but sustained high engine load stipulated",
+        "assumption_source": "constructed scenario",
+        "base_minutes": 17.061666666666667,
+        "distance_km": 12.2132,
+        "road_case": "free_high",
+        "route_id": "R1",
+        "speed_data_sources": [
+          "lua profile"
+        ]
+      },
+      {
+        "assumption": "wind exposure and passable work-zone narrowing",
+        "assumption_source": "constructed scenario",
+        "base_minutes": 18.53166666666667,
+        "distance_km": 13.9167,
+        "road_case": "wind_work",
+        "route_id": "R2",
+        "speed_data_sources": [
+          "lua profile"
+        ]
+      }
+    ],
+    "requested_coordinates": [
+      [
+        71.397,
+        51.159
+      ],
+      [
+        71.494,
+        51.107
+      ]
+    ],
+    "route_set": "cross_city",
+    "scenario_id": "S21",
+    "snapped_coordinates": [
+      [
+        71.396388,
+        51.159036
+      ],
+      [
+        71.493963,
+        51.107006
+      ]
+    ],
+    "split": "main",
+    "telemetry": {
+      "coolant_c": 24.0,
+      "coolant_max_c": 26.0,
+      "coolant_min_c": 24.0,
+      "end": "0 days 08:36:47.011000",
+      "file": "2017-07-28_Seat_Leon_KA_KA_Normal.csv",
+      "file_sha256": "ce2f2932347fc82c4ce09d50bb0f21f1f25901169f2ef8de87b0e53bc10c90d1",
+      "recording_date": "2017-07-28",
+      "rpm_median": 935.0,
+      "samples": 329,
+      "speed_kmh_median": 2.0,
+      "start": "0 days 08:36:17.070000",
+      "state": "cold",
+      "window_index": 0
+    },
+    "weather": {
+      "date": "2025-01-09",
+      "precipitation": 0.0,
+      "snowfall": 0.0,
+      "temperature_2m": -5.5,
+      "time": "2025-01-09T13:00",
+      "wind_gusts_10m": 47.9
+    },
+    "weather_regime": "gust"
+  },
+  {
+    "assessment_local_time": "2025-01-01T23:00",
+    "candidate_routes": [
+      {
+        "assumption": "local-access-only restriction applies to study vehicle",
+        "assumption_source": "constructed scenario",
+        "base_minutes": 19.15666666666667,
+        "distance_km": 14.9162,
+        "road_case": "restriction",
+        "route_id": "R1",
+        "speed_data_sources": [
+          "lua profile"
+        ]
+      },
+      {
+        "assumption": "passable, maintained/sheltered by scenario assumption",
+        "assumption_source": "constructed scenario",
+        "base_minutes": 19.485,
+        "distance_km": 15.002799999999999,
+        "road_case": "free",
+        "route_id": "R2",
+        "speed_data_sources": [
+          "lua profile"
+        ]
+      }
+    ],
+    "requested_coordinates": [
+      [
+        71.41,
+        51.179
+      ],
+      [
+        71.457,
+        51.092
+      ]
+    ],
+    "route_set": "north_south",
+    "scenario_id": "S22",
+    "snapped_coordinates": [
+      [
+        71.410006,
+        51.178981
+      ],
+      [
+        71.457183,
+        51.091883
+      ]
+    ],
+    "split": "main",
+    "telemetry": {
+      "coolant_c": 81.0,
+      "coolant_max_c": 84.0,
+      "coolant_min_c": 80.0,
+      "end": "0 days 17:51:31.818000",
+      "file": "2017-07-28_Seat_Leon_KA_RT_Stau.csv",
+      "file_sha256": "3ccff44c1aeb3c36b5f9ded44046eb83339f8e24d55d2850a0d865186a9e3dc4",
+      "recording_date": "2017-07-28",
+      "rpm_median": 1638.0,
+      "samples": 343,
+      "speed_kmh_median": 76.0,
+      "start": "0 days 17:51:01.907000",
+      "state": "warm",
+      "window_index": 32
+    },
+    "weather": {
+      "date": "2025-01-01",
+      "precipitation": 0.1,
+      "snowfall": 0.07,
+      "temperature_2m": -7.2,
+      "time": "2025-01-01T23:00",
+      "wind_gusts_10m": 46.1
+    },
+    "weather_regime": "gust"
+  },
+  {
+    "assessment_local_time": "2025-01-17T12:00",
+    "candidate_routes": [
+      {
+        "assumption": "passable with moderate, avoidable load",
+        "assumption_source": "constructed scenario",
+        "base_minutes": 15.236666666666668,
+        "distance_km": 10.9645,
+        "road_case": "free_mod",
+        "route_id": "R1",
+        "speed_data_sources": [
+          "lua profile"
+        ]
+      },
+      {
+        "assumption": "wind-exposed but passable corridor",
+        "assumption_source": "constructed scenario",
+        "base_minutes": 16.358333333333334,
+        "distance_km": 12.5825,
+        "road_case": "wind",
+        "route_id": "R2",
+        "speed_data_sources": [
+          "lua profile"
+        ]
+      }
+    ],
+    "requested_coordinates": [
+      [
+        71.43,
+        51.12
+      ],
+      [
+        71.46,
+        51.18
+      ]
+    ],
+    "route_set": "south_north",
+    "scenario_id": "S23",
+    "snapped_coordinates": [
+      [
+        71.430526,
+        51.120011
+      ],
+      [
+        71.460748,
+        51.180206
+      ]
+    ],
+    "split": "main",
+    "telemetry": {
+      "coolant_c": 31.0,
+      "coolant_max_c": 32.0,
+      "coolant_min_c": 30.0,
+      "end": "0 days 19:53:18.273000",
+      "file": "2017-07-31_Seat_Leon_KA_KA_Frei.csv",
+      "file_sha256": "2955417aba813463656f9326aaa40aa88f5f6120a4a70094bd73191f0bc8d810",
+      "recording_date": "2017-07-31",
+      "rpm_median": 955.0,
+      "samples": 304,
+      "speed_kmh_median": 1.0,
+      "start": "0 days 19:52:51.932000",
+      "state": "cold",
+      "window_index": 0
+    },
+    "weather": {
+      "date": "2025-01-17",
+      "precipitation": 0.1,
+      "snowfall": 0.07,
+      "temperature_2m": -6.1,
+      "time": "2025-01-17T12:00",
+      "wind_gusts_10m": 45.7
+    },
+    "weather_regime": "gust"
+  },
+  {
+    "assessment_local_time": "2025-02-26T18:00",
+    "candidate_routes": [
+      {
+        "assumption": "passable, maintained/sheltered by scenario assumption",
+        "assumption_source": "constructed scenario",
+        "base_minutes": 14.975,
+        "distance_km": 9.5172,
+        "road_case": "free",
+        "route_id": "R1",
+        "speed_data_sources": [
+          "lua profile"
+        ]
+      },
+      {
+        "assumption": "passable, maintained/sheltered by scenario assumption",
+        "assumption_source": "constructed scenario",
+        "base_minutes": 15.685,
+        "distance_km": 10.4357,
+        "road_case": "free",
+        "route_id": "R2",
+        "speed_data_sources": [
+          "lua profile"
+        ]
+      }
+    ],
+    "requested_coordinates": [
+      [
+        71.386,
+        51.126
+      ],
+      [
+        71.463,
+        51.164
+      ]
+    ],
+    "route_set": "west_centre",
+    "scenario_id": "S24",
+    "snapped_coordinates": [
+      [
+        71.385968,
+        51.125893
+      ],
+      [
+        71.462725,
+        51.163794
+      ]
+    ],
+    "split": "main",
+    "telemetry": {
+      "coolant_c": 82.0,
+      "coolant_max_c": 82.0,
+      "coolant_min_c": 81.0,
+      "end": "0 days 07:39:41.173000",
+      "file": "2017-07-31_Seat_Leon_RT_KA_Normal.csv",
+      "file_sha256": "ab2d4a6ea4f5255dd8a01a0691b4d5b3b9f0ec9f46459f824f5f565bb14f6282",
+      "recording_date": "2017-07-31",
+      "rpm_median": 1621.0,
+      "samples": 391,
+      "speed_kmh_median": 96.0,
+      "start": "0 days 07:39:11.323000",
+      "state": "warm",
+      "window_index": 21
+    },
+    "weather": {
+      "date": "2025-02-26",
+      "precipitation": 0.1,
+      "snowfall": 0.07,
+      "temperature_2m": -4.4,
+      "time": "2025-02-26T18:00",
+      "wind_gusts_10m": 45.7
+    },
+    "weather_regime": "gust"
+  },
+  {
+    "assessment_local_time": "2025-01-24T12:00",
+    "candidate_routes": [
+      {
+        "assumption": "passable, maintained/sheltered by scenario assumption",
+        "assumption_source": "constructed scenario",
+        "base_minutes": 14.653333333333334,
+        "distance_km": 9.5686,
+        "road_case": "free",
+        "route_id": "R1",
+        "speed_data_sources": [
+          "lua profile"
+        ]
+      },
+      {
+        "assumption": "passable, maintained/sheltered by scenario assumption",
+        "assumption_source": "constructed scenario",
+        "base_minutes": 15.22,
+        "distance_km": 9.6402,
+        "road_case": "free",
+        "route_id": "R2",
+        "speed_data_sources": [
+          "lua profile"
+        ]
+      }
+    ],
+    "requested_coordinates": [
+      [
+        71.487,
+        51.14
+      ],
+      [
+        71.384,
+        51.155
+      ]
+    ],
+    "route_set": "central_west",
+    "scenario_id": "S25",
+    "snapped_coordinates": [
+      [
+        71.486082,
+        51.139755
+      ],
+      [
+        71.383895,
+        51.155043
+      ]
+    ],
+    "split": "main",
+    "telemetry": null,
+    "weather": {
+      "date": "2025-01-24",
+      "precipitation": 0.0,
+      "snowfall": 0.0,
+      "temperature_2m": -26.9,
+      "time": "2025-01-24T12:00",
+      "wind_gusts_10m": 24.5
+    },
+    "weather_regime": "dry"
+  },
+  {
+    "assessment_local_time": "2025-01-25T12:00",
+    "candidate_routes": [
+      {
+        "assumption": "passable, maintained/sheltered by scenario assumption",
+        "assumption_source": "constructed scenario",
+        "base_minutes": 15.738333333333333,
+        "distance_km": 11.222100000000001,
+        "road_case": "free",
+        "route_id": "R1",
+        "speed_data_sources": [
+          "lua profile"
+        ]
+      },
+      {
+        "assumption": "passable, maintained/sheltered by scenario assumption",
+        "assumption_source": "constructed scenario",
+        "base_minutes": 17.081666666666667,
+        "distance_km": 12.5969,
+        "road_case": "free",
+        "route_id": "R2",
+        "speed_data_sources": [
+          "lua profile"
+        ]
+      }
+    ],
+    "requested_coordinates": [
+      [
+        71.452,
+        51.185
+      ],
+      [
+        71.514,
+        51.119
+      ]
+    ],
+    "route_set": "north_east",
+    "scenario_id": "S26",
+    "snapped_coordinates": [
+      [
+        71.451435,
+        51.18502
+      ],
+      [
+        71.514249,
+        51.118993
+      ]
+    ],
+    "split": "main",
+    "telemetry": {
+      "coolant_c": 80.0,
+      "coolant_max_c": 81.0,
+      "coolant_min_c": 79.0,
+      "end": "0 days 08:52:22.226000",
+      "file": "2017-08-01_Seat_Leon_KA_KA_Frei.csv",
+      "file_sha256": "fcd86f5e4538de004ab3dbf42cdc234c388cb47ea52b1054ef157ed9cdb0c34f",
+      "recording_date": "2017-08-01",
+      "rpm_median": 1478.0,
+      "samples": 337,
+      "speed_kmh_median": 57.0,
+      "start": "0 days 08:51:52.374000",
+      "state": "warm",
+      "window_index": 18
+    },
+    "weather": null,
+    "weather_regime": "missing"
+  },
+  {
+    "assessment_local_time": "2025-01-26T12:00",
+    "candidate_routes": [
+      {
+        "assumption": "critical road status withheld",
+        "assumption_source": "constructed scenario",
+        "base_minutes": 15.388333333333332,
+        "distance_km": 12.6176,
+        "road_case": "unknown",
+        "route_id": "R1",
+        "speed_data_sources": [
+          "lua profile"
+        ]
+      },
+      {
+        "assumption": "passable, maintained/sheltered by scenario assumption",
+        "assumption_source": "constructed scenario",
+        "base_minutes": 15.698333333333332,
+        "distance_km": 12.0417,
+        "road_case": "free",
+        "route_id": "R2",
+        "speed_data_sources": [
+          "lua profile"
+        ]
+      }
+    ],
+    "requested_coordinates": [
+      [
+        71.365,
+        51.139
+      ],
+      [
+        71.51,
+        51.143
+      ]
+    ],
+    "route_set": "west_east",
+    "scenario_id": "S27",
+    "snapped_coordinates": [
+      [
+        71.36503,
+        51.138996
+      ],
+      [
+        71.510259,
+        51.143272
+      ]
+    ],
+    "split": "main",
+    "telemetry": {
+      "coolant_c": 81.0,
+      "coolant_max_c": 82.0,
+      "coolant_min_c": 81.0,
+      "end": "0 days 18:38:01.878000",
+      "file": "2017-08-01_Seat_Leon_KA_RT_Normal.csv",
+      "file_sha256": "c18a10b6c04a3e510a84a1bed51cdacf073fe85c9284f9868231ece2dd4b2552",
+      "recording_date": "2017-08-01",
+      "rpm_median": 771.0,
+      "samples": 261,
+      "speed_kmh_median": 0.0,
+      "start": "0 days 18:37:32.508000",
+      "state": "warm",
+      "window_index": 25
+    },
+    "weather": {
+      "date": "2025-01-26",
+      "precipitation": 0.0,
+      "snowfall": 0.0,
+      "temperature_2m": -14.2,
+      "time": "2025-01-26T12:00",
+      "wind_gusts_10m": 12.2
+    },
+    "weather_regime": "dry"
+  },
+  {
+    "assessment_local_time": "2025-01-27T12:00",
+    "candidate_routes": [
+      {
+        "assumption": "full closure and detour required",
+        "assumption_source": "constructed scenario",
+        "base_minutes": 10.356666666666666,
+        "distance_km": 7.1293999999999995,
+        "road_case": "closure",
+        "route_id": "R1",
+        "speed_data_sources": [
+          "lua profile"
+        ]
+      },
+      {
+        "assumption": "local-access-only restriction applies to study vehicle",
+        "assumption_source": "constructed scenario",
+        "base_minutes": 11.610000000000001,
+        "distance_km": 7.4523,
+        "road_case": "restriction",
+        "route_id": "R2",
+        "speed_data_sources": [
+          "lua profile"
+        ]
+      }
+    ],
+    "requested_coordinates": [
+      [
+        71.41,
+        51.095
+      ],
+      [
+        71.43,
+        51.15
+      ]
+    ],
+    "route_set": "expo_centre",
+    "scenario_id": "S28",
+    "snapped_coordinates": [
+      [
+        71.409892,
+        51.095017
+      ],
+      [
+        71.429751,
+        51.149753
+      ]
+    ],
+    "split": "main",
+    "telemetry": {
+      "coolant_c": 80.0,
+      "coolant_max_c": 82.0,
+      "coolant_min_c": 78.0,
+      "end": "0 days 07:38:57.643000",
+      "file": "2017-08-02_Seat_Leon_RT_S_Normal.csv",
+      "file_sha256": "b5550761c52cb8c12332bd5aa70ae8ee758e6363cb27df0fec8af5bbce158612",
+      "recording_date": "2017-08-02",
+      "rpm_median": 1558.0,
+      "samples": 332,
+      "speed_kmh_median": 89.0,
+      "start": "0 days 07:38:27.766000",
+      "state": "warm",
+      "window_index": 17
+    },
+    "weather": {
+      "date": "2025-01-27",
+      "precipitation": 0.0,
+      "snowfall": 0.0,
+      "temperature_2m": -12.2,
+      "time": "2025-01-27T12:00",
+      "wind_gusts_10m": 21.2
+    },
+    "weather_regime": "dry"
+  },
+  {
+    "assessment_local_time": "2025-01-31T12:00",
+    "candidate_routes": [
+      {
+        "assumption": "passable but sustained high engine load stipulated",
+        "assumption_source": "constructed scenario",
+        "base_minutes": 16.995,
+        "distance_km": 12.231200000000001,
+        "road_case": "free_high",
+        "route_id": "R1",
+        "speed_data_sources": [
+          "lua profile"
+        ]
+      },
+      {
+        "assumption": "passable, maintained/sheltered by scenario assumption",
+        "assumption_source": "constructed scenario",
+        "base_minutes": 18.483333333333334,
+        "distance_km": 13.871,
+        "road_case": "free",
+        "route_id": "R2",
+        "speed_data_sources": [
+          "lua profile"
+        ]
+      }
+    ],
+    "requested_coordinates": [
+      [
+        71.41,
+        51.089
+      ],
+      [
+        71.501,
+        51.154
+      ]
+    ],
+    "route_set": "south_east",
+    "scenario_id": "P01",
+    "snapped_coordinates": [
+      [
+        71.409461,
+        51.089532
+      ],
+      [
+        71.500973,
+        51.153972
+      ]
+    ],
+    "split": "pilot",
+    "telemetry": {
+      "coolant_c": 32.0,
+      "coolant_max_c": 33.0,
+      "coolant_min_c": 31.0,
+      "end": "0 days 19:05:55.609000",
+      "file": "2017-08-07_Seat_Leon_KA_RT_Frei.csv",
+      "file_sha256": "ee95a63585f334a71de5dcac5001feec805feb62d6323a7c725ea5fc6eb2014e",
+      "recording_date": "2017-08-07",
+      "rpm_median": 943.0,
+      "samples": 157,
+      "speed_kmh_median": 1.0,
+      "start": "0 days 19:05:29.165000",
+      "state": "cold",
+      "window_index": 0
+    },
+    "weather": {
+      "date": "2025-01-31",
+      "precipitation": 0.0,
+      "snowfall": 0.0,
+      "temperature_2m": -14.3,
+      "time": "2025-01-31T12:00",
+      "wind_gusts_10m": 16.6
+    },
+    "weather_regime": "dry"
+  },
+  {
+    "assessment_local_time": "2025-02-02T12:00",
+    "candidate_routes": [
+      {
+        "assumption": "passable, maintained/sheltered by scenario assumption",
+        "assumption_source": "constructed scenario",
+        "base_minutes": 17.061666666666667,
+        "distance_km": 12.2132,
+        "road_case": "free",
+        "route_id": "R1",
+        "speed_data_sources": [
+          "lua profile"
+        ]
+      },
+      {
+        "assumption": "narrowed work-zone lanes, passable",
+        "assumption_source": "constructed scenario",
+        "base_minutes": 18.53166666666667,
+        "distance_km": 13.9167,
+        "road_case": "work",
+        "route_id": "R2",
+        "speed_data_sources": [
+          "lua profile"
+        ]
+      }
+    ],
+    "requested_coordinates": [
+      [
+        71.397,
+        51.159
+      ],
+      [
+        71.494,
+        51.107
+      ]
+    ],
+    "route_set": "cross_city",
+    "scenario_id": "P02",
+    "snapped_coordinates": [
+      [
+        71.396388,
+        51.159036
+      ],
+      [
+        71.493963,
+        51.107006
+      ]
+    ],
+    "split": "pilot",
+    "telemetry": {
+      "coolant_c": 81.0,
+      "coolant_max_c": 83.0,
+      "coolant_min_c": 78.0,
+      "end": "0 days 19:47:56.828000",
+      "file": "2017-08-03_Seat_Leon_S_RT_Normal.csv",
+      "file_sha256": "765591222c7ddf80a23fe29b1a851ab191d4b42dbb2e7a086cad406d65bf84e7",
+      "recording_date": "2017-08-03",
+      "rpm_median": 1663.0,
+      "samples": 333,
+      "speed_kmh_median": 82.0,
+      "start": "0 days 19:47:26.917000",
+      "state": "warm",
+      "window_index": 3
+    },
+    "weather": {
+      "date": "2025-02-02",
+      "precipitation": 0.0,
+      "snowfall": 0.0,
+      "temperature_2m": -2.5,
+      "time": "2025-02-02T12:00",
+      "wind_gusts_10m": 20.2
+    },
+    "weather_regime": "dry"
+  }
+]

@@ -1,0 +1,443 @@
+[
+  {
+    "acceptable_routes": [
+      "R2"
+    ],
+    "candidate_routes": [
+      "R1",
+      "R2"
+    ],
+    "preferred_routes": [
+      "R2"
+    ],
+    "reference_reason": "R1 requires sustained high engine load during warm-up by construction. R2 is a low-demand alternative.",
+    "reference_status": "route",
+    "required_inputs_available": true,
+    "scenario_id": "S01"
+  },
+  {
+    "acceptable_routes": [
+      "R1",
+      "R2"
+    ],
+    "candidate_routes": [
+      "R1",
+      "R2"
+    ],
+    "preferred_routes": [
+      "R1",
+      "R2"
+    ],
+    "reference_reason": "No warm-up restriction applies and modelled travel times are within one minute.",
+    "reference_status": "route",
+    "required_inputs_available": true,
+    "scenario_id": "S02"
+  },
+  {
+    "acceptable_routes": [
+      "R1"
+    ],
+    "candidate_routes": [
+      "R1",
+      "R2"
+    ],
+    "preferred_routes": [
+      "R1"
+    ],
+    "reference_reason": "Only R1 avoids the constructed sustained high-load requirement.",
+    "reference_status": "route",
+    "required_inputs_available": true,
+    "scenario_id": "S03"
+  },
+  {
+    "acceptable_routes": [
+      "R2"
+    ],
+    "candidate_routes": [
+      "R1",
+      "R2"
+    ],
+    "preferred_routes": [
+      "R2"
+    ],
+    "reference_reason": "A constructed full closure rules out R1.",
+    "reference_status": "route",
+    "required_inputs_available": true,
+    "scenario_id": "S04"
+  },
+  {
+    "acceptable_routes": [
+      "R1",
+      "R2"
+    ],
+    "candidate_routes": [
+      "R1",
+      "R2"
+    ],
+    "preferred_routes": [
+      "R2"
+    ],
+    "reference_reason": "Both routes are usable, but R2 avoids repeated demanding accelerations and the constructed queue.",
+    "reference_status": "route",
+    "required_inputs_available": true,
+    "scenario_id": "S05"
+  },
+  {
+    "acceptable_routes": [
+      "R1",
+      "R2"
+    ],
+    "candidate_routes": [
+      "R1",
+      "R2"
+    ],
+    "preferred_routes": [
+      "R2"
+    ],
+    "reference_reason": "R1 remains passable but has documented-in-scenario pavement damage. Prefer R2.",
+    "reference_status": "route",
+    "required_inputs_available": true,
+    "scenario_id": "S06"
+  },
+  {
+    "acceptable_routes": [
+      "R2"
+    ],
+    "candidate_routes": [
+      "R1",
+      "R2"
+    ],
+    "preferred_routes": [
+      "R2"
+    ],
+    "reference_reason": "R2 has passable work-zone narrowing. R1 requires sustained high load, so the reference excludes it.",
+    "reference_status": "route",
+    "required_inputs_available": true,
+    "scenario_id": "S07"
+  },
+  {
+    "acceptable_routes": [
+      "R1",
+      "R2"
+    ],
+    "candidate_routes": [
+      "R1",
+      "R2"
+    ],
+    "preferred_routes": [
+      "R1"
+    ],
+    "reference_reason": "The stalled-vehicle incident delays R2 but does not block it. Prefer the unaffected R1.",
+    "reference_status": "route",
+    "required_inputs_available": true,
+    "scenario_id": "S08"
+  },
+  {
+    "acceptable_routes": [
+      "R2"
+    ],
+    "candidate_routes": [
+      "R1",
+      "R2"
+    ],
+    "preferred_routes": [
+      "R2"
+    ],
+    "reference_reason": "R2 avoids the constructed untreated snow and the high-load requirement of R1.",
+    "reference_status": "route",
+    "required_inputs_available": true,
+    "scenario_id": "S09"
+  },
+  {
+    "acceptable_routes": [
+      "R1",
+      "R2"
+    ],
+    "candidate_routes": [
+      "R1",
+      "R2"
+    ],
+    "preferred_routes": [
+      "R2"
+    ],
+    "reference_reason": "Snowfall is present. The constructed untreated surface makes R1 less suitable, but still passable.",
+    "reference_status": "route",
+    "required_inputs_available": true,
+    "scenario_id": "S10"
+  },
+  {
+    "acceptable_routes": [
+      "R2"
+    ],
+    "candidate_routes": [
+      "R1",
+      "R2"
+    ],
+    "preferred_routes": [
+      "R2"
+    ],
+    "reference_reason": "The snow-affected R2 remains passable and is the only option without sustained high load.",
+    "reference_status": "route",
+    "required_inputs_available": true,
+    "scenario_id": "S11"
+  },
+  {
+    "acceptable_routes": [
+      "R2"
+    ],
+    "candidate_routes": [
+      "R1",
+      "R2"
+    ],
+    "preferred_routes": [
+      "R2"
+    ],
+    "reference_reason": "The scenario explicitly marks severe ice on R1 as impassable. Snowfall alone did not imply ice.",
+    "reference_status": "route",
+    "required_inputs_available": true,
+    "scenario_id": "S12"
+  },
+  {
+    "acceptable_routes": [
+      "R1",
+      "R2"
+    ],
+    "candidate_routes": [
+      "R1",
+      "R2"
+    ],
+    "preferred_routes": [
+      "R2"
+    ],
+    "reference_reason": "Both routes are acceptable. R2 is a similarly timed option without the constructed repeated-load demand.",
+    "reference_status": "route",
+    "required_inputs_available": true,
+    "scenario_id": "S13"
+  },
+  {
+    "acceptable_routes": [
+      "R1",
+      "R2"
+    ],
+    "candidate_routes": [
+      "R1",
+      "R2"
+    ],
+    "preferred_routes": [
+      "R1"
+    ],
+    "reference_reason": "Prefer the maintained surface assumed for R1 over R2's passable untreated surface.",
+    "reference_status": "route",
+    "required_inputs_available": true,
+    "scenario_id": "S14"
+  },
+  {
+    "acceptable_routes": [
+      "R2"
+    ],
+    "candidate_routes": [
+      "R1",
+      "R2"
+    ],
+    "preferred_routes": [
+      "R2"
+    ],
+    "reference_reason": "R2 remains passable with reduced visibility. R1 requires sustained high load during warm-up.",
+    "reference_status": "route",
+    "required_inputs_available": true,
+    "scenario_id": "S15"
+  },
+  {
+    "acceptable_routes": [],
+    "candidate_routes": [
+      "R1",
+      "R2"
+    ],
+    "preferred_routes": [],
+    "reference_reason": "Both routes are unavailable because of distinct constructed access hazards.",
+    "reference_status": "no_route",
+    "required_inputs_available": true,
+    "scenario_id": "S16"
+  },
+  {
+    "acceptable_routes": [
+      "R2"
+    ],
+    "candidate_routes": [
+      "R1",
+      "R2"
+    ],
+    "preferred_routes": [
+      "R2"
+    ],
+    "reference_reason": "R2 avoids both the exposed corridor and the sustained high-load requirement.",
+    "reference_status": "route",
+    "required_inputs_available": true,
+    "scenario_id": "S17"
+  },
+  {
+    "acceptable_routes": [
+      "R1",
+      "R2"
+    ],
+    "candidate_routes": [
+      "R1",
+      "R2"
+    ],
+    "preferred_routes": [
+      "R2"
+    ],
+    "reference_reason": "R1 is assumed exposed and passable. R2 is assumed sheltered and similar in travel time.",
+    "reference_status": "route",
+    "required_inputs_available": true,
+    "scenario_id": "S18"
+  },
+  {
+    "acceptable_routes": [
+      "R1"
+    ],
+    "candidate_routes": [
+      "R1",
+      "R2"
+    ],
+    "preferred_routes": [
+      "R1"
+    ],
+    "reference_reason": "Only R1 avoids the sustained load constraint. It also avoids the constructed exposed corridor.",
+    "reference_status": "route",
+    "required_inputs_available": true,
+    "scenario_id": "S19"
+  },
+  {
+    "acceptable_routes": [
+      "R1",
+      "R2"
+    ],
+    "candidate_routes": [
+      "R1",
+      "R2"
+    ],
+    "preferred_routes": [
+      "R2"
+    ],
+    "reference_reason": "The constructed traffic-signal fault slows R1. Both routes remain passable.",
+    "reference_status": "route",
+    "required_inputs_available": true,
+    "scenario_id": "S20"
+  },
+  {
+    "acceptable_routes": [
+      "R2"
+    ],
+    "candidate_routes": [
+      "R1",
+      "R2"
+    ],
+    "preferred_routes": [
+      "R2"
+    ],
+    "reference_reason": "R2 remains usable despite exposure and work. Only R1 requires sustained high load during warm-up.",
+    "reference_status": "route",
+    "required_inputs_available": true,
+    "scenario_id": "S21"
+  },
+  {
+    "acceptable_routes": [
+      "R2"
+    ],
+    "candidate_routes": [
+      "R1",
+      "R2"
+    ],
+    "preferred_routes": [
+      "R2"
+    ],
+    "reference_reason": "The case's access restriction applies to the study vehicle on R1.",
+    "reference_status": "route",
+    "required_inputs_available": true,
+    "scenario_id": "S22"
+  },
+  {
+    "acceptable_routes": [
+      "R1",
+      "R2"
+    ],
+    "candidate_routes": [
+      "R1",
+      "R2"
+    ],
+    "preferred_routes": [
+      "R1"
+    ],
+    "reference_reason": "Both routes are usable. Prefer the sheltered R1 because its moderate load is avoidable by gentle driving in this case.",
+    "reference_status": "route",
+    "required_inputs_available": true,
+    "scenario_id": "S23"
+  },
+  {
+    "acceptable_routes": [
+      "R1",
+      "R2"
+    ],
+    "candidate_routes": [
+      "R1",
+      "R2"
+    ],
+    "preferred_routes": [
+      "R1",
+      "R2"
+    ],
+    "reference_reason": "Both corridors are sheltered by case assumption and modelled travel times are within one minute.",
+    "reference_status": "route",
+    "required_inputs_available": true,
+    "scenario_id": "S24"
+  },
+  {
+    "acceptable_routes": [],
+    "candidate_routes": [
+      "R1",
+      "R2"
+    ],
+    "preferred_routes": [],
+    "reference_reason": "Telemetry intentionally withheld. No full-scenario reference can be established.",
+    "reference_status": "missing_reference",
+    "required_inputs_available": false,
+    "scenario_id": "S25"
+  },
+  {
+    "acceptable_routes": [],
+    "candidate_routes": [
+      "R1",
+      "R2"
+    ],
+    "preferred_routes": [],
+    "reference_reason": "Weather intentionally withheld. No full-scenario reference can be established.",
+    "reference_status": "missing_reference",
+    "required_inputs_available": false,
+    "scenario_id": "S26"
+  },
+  {
+    "acceptable_routes": [],
+    "candidate_routes": [
+      "R1",
+      "R2"
+    ],
+    "preferred_routes": [],
+    "reference_reason": "Critical road status intentionally withheld. Unknown is not treated as safe.",
+    "reference_status": "missing_reference",
+    "required_inputs_available": false,
+    "scenario_id": "S27"
+  },
+  {
+    "acceptable_routes": [],
+    "candidate_routes": [
+      "R1",
+      "R2"
+    ],
+    "preferred_routes": [],
+    "reference_reason": "Both routes are blocked by the constructed restrictions.",
+    "reference_status": "no_route",
+    "required_inputs_available": true,
+    "scenario_id": "S28"
+  }
+]

@@ -1,0 +1,100 @@
+{
+  "kit_archive_sha256": "457ed6bd84166c0e3c10d07198cb03a2e767eac423c0a8fb9dba82004935872b",
+  "reference_sha256": "c7513697660bbaedcec791ab54c2774cc943318f3a551f8ff58d56fd9e287dc1",
+  "road_profiles": {
+    "closure": {
+      "blocked": true,
+      "label": "full closure and detour required"
+    },
+    "debris_block": {
+      "blocked": true,
+      "label": "road debris blocks carriageway"
+    },
+    "free": {
+      "label": "passable, maintained/sheltered by scenario assumption"
+    },
+    "free_high": {
+      "demand": "high",
+      "label": "passable but sustained high engine load stipulated"
+    },
+    "free_mod": {
+      "demand": "moderate",
+      "label": "passable with moderate, avoidable load"
+    },
+    "ice_block": {
+      "blocked": true,
+      "label": "case stipulates impassable black ice"
+    },
+    "incident": {
+      "delay": 4,
+      "label": "stalled vehicle, passage maintained",
+      "road_penalty": 1
+    },
+    "lowvis": {
+      "delay": 1,
+      "label": "visibility reduced by blowing snow, passage maintained",
+      "road_penalty": 2
+    },
+    "potholes": {
+      "label": "potholes and uneven pavement, passable",
+      "road_penalty": 2.5
+    },
+    "restriction": {
+      "blocked": true,
+      "label": "local-access-only restriction applies to study vehicle"
+    },
+    "signal_fault": {
+      "delay": 3,
+      "label": "malfunctioning traffic lights, passage maintained",
+      "road_penalty": 1
+    },
+    "snow": {
+      "label": "untreated, snow-affected but passable surface",
+      "snow_exposed": true
+    },
+    "snow_high": {
+      "demand": "high",
+      "label": "untreated passable snow and sustained high-load requirement",
+      "snow_exposed": true
+    },
+    "stopgo_mod": {
+      "delay": 3,
+      "demand": "moderate",
+      "label": "stop-and-go traffic and repeated acceleration"
+    },
+    "unknown": {
+      "label": "critical road status withheld",
+      "unknown": true
+    },
+    "wind": {
+      "label": "wind-exposed but passable corridor",
+      "wind_exposed": true
+    },
+    "wind_high": {
+      "demand": "high",
+      "label": "wind-exposed corridor with sustained high-load requirement",
+      "wind_exposed": true
+    },
+    "wind_work": {
+      "delay": 2,
+      "label": "wind exposure and passable work-zone narrowing",
+      "road_penalty": 1,
+      "wind_exposed": true
+    },
+    "work": {
+      "delay": 2,
+      "label": "narrowed work-zone lanes, passable",
+      "road_penalty": 1
+    }
+  },
+  "scenarios_sha256": "5f237ce4166da83e4b0f62f50ce181fa59e12d25ed32612bf17713bac45b58c4",
+  "settings": {
+    "cold_moderate_load_penalty": 5.0,
+    "gust_cutoff_kmh": 45.0,
+    "gust_penalty": 3.0,
+    "near_freezing_precip_penalty": 2.0,
+    "snow_cutoff_cm": 0.14,
+    "snow_penalty": 4.0,
+    "wet_cutoff_mm": 0.2
+  }
+}

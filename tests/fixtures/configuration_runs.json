@@ -1,0 +1,1623 @@
+[
+  {
+    "configuration": "A",
+    "costs": {
+      "R1": {
+        "base": 10.356666666666666,
+        "constructed_delay": 0.0,
+        "gust_penalty": 0.0,
+        "near_freezing_precip_penalty": 0.0,
+        "road_penalty": 0.0,
+        "snow_penalty": 0.0,
+        "total": 10.356667,
+        "warmup_penalty": 0.0
+      },
+      "R2": {
+        "base": 11.610000000000001,
+        "constructed_delay": 0.0,
+        "gust_penalty": 0.0,
+        "near_freezing_precip_penalty": 0.0,
+        "road_penalty": 0.0,
+        "snow_penalty": 0.0,
+        "total": 11.61,
+        "warmup_penalty": 0.0
+      }
+    },
+    "reason": "R1 has lowest model cost. Added factors: none. ",
+    "reference_reason": "R1 requires sustained high engine load during warm-up by construction. R2 is a low-demand alternative.",
+    "reference_status": "route",
+    "route_id": "R1",
+    "route_set": "expo_centre",
+    "scenario_id": "S01",
+    "score": 0.0,
+    "status": "route",
+    "vehicle_state": "cold",
+    "weather_regime": "dry"
+  },
+  {
+    "configuration": "B",
+    "costs": {
+      "R2": {
+        "base": 11.610000000000001,
+        "constructed_delay": 0.0,
+        "gust_penalty": 0.0,
+        "near_freezing_precip_penalty": 0.0,
+        "road_penalty": 0.0,
+        "snow_penalty": 0.0,
+        "total": 11.61,
+        "warmup_penalty": 0.0
+      }
+    },
+    "reason": "R2 has lowest model cost. Added factors: none. R1 excluded: constructed sustained high-load requirement during cold operation",
+    "reference_reason": "R1 requires sustained high engine load during warm-up by construction. R2 is a low-demand alternative.",
+    "reference_status": "route",
+    "route_id": "R2",
+    "route_set": "expo_centre",
+    "scenario_id": "S01",
+    "score": 2.0,
+    "status": "route",
+    "vehicle_state": "cold",
+    "weather_regime": "dry"
+  },
+  {
+    "configuration": "A",
+    "costs": {
+      "R1": {
+        "base": 15.388333333333332,
+        "constructed_delay": 0.0,
+        "gust_penalty": 0.0,
+        "near_freezing_precip_penalty": 0.0,
+        "road_penalty": 0.0,
+        "snow_penalty": 0.0,
+        "total": 15.388333,
+        "warmup_penalty": 0.0
+      },
+      "R2": {
+        "base": 15.698333333333332,
+        "constructed_delay": 0.0,
+        "gust_penalty": 0.0,
+        "near_freezing_precip_penalty": 0.0,
+        "road_penalty": 0.0,
+        "snow_penalty": 0.0,
+        "total": 15.698333,
+        "warmup_penalty": 0.0
+      }
+    },
+    "reason": "R1 has lowest model cost. Added factors: none. ",
+    "reference_reason": "No warm-up restriction applies and modelled travel times are within one minute.",
+    "reference_status": "route",
+    "route_id": "R1",
+    "route_set": "west_east",
+    "scenario_id": "S02",
+    "score": 2.0,
+    "status": "route",
+    "vehicle_state": "warm",
+    "weather_regime": "dry"
+  },
+  {
+    "configuration": "B",
+    "costs": {
+      "R1": {
+        "base": 15.388333333333332,
+        "constructed_delay": 0.0,
+        "gust_penalty": 0.0,
+        "near_freezing_precip_penalty": 0.0,
+        "road_penalty": 0.0,
+        "snow_penalty": 0.0,
+        "total": 15.388333,
+        "warmup_penalty": 0.0
+      },
+      "R2": {
+        "base": 15.698333333333332,
+        "constructed_delay": 0.0,
+        "gust_penalty": 0.0,
+        "near_freezing_precip_penalty": 0.0,
+        "road_penalty": 0.0,
+        "snow_penalty": 0.0,
+        "total": 15.698333,
+        "warmup_penalty": 0.0
+      }
+    },
+    "reason": "R1 has lowest model cost. Added factors: none. ",
+    "reference_reason": "No warm-up restriction applies and modelled travel times are within one minute.",
+    "reference_status": "route",
+    "route_id": "R1",
+    "route_set": "west_east",
+    "scenario_id": "S02",
+    "score": 2.0,
+    "status": "route",
+    "vehicle_state": "warm",
+    "weather_regime": "dry"
+  },
+  {
+    "configuration": "A",
+    "costs": {
+      "R1": {
+        "base": 15.236666666666668,
+        "constructed_delay": 0.0,
+        "gust_penalty": 0.0,
+        "near_freezing_precip_penalty": 0.0,
+        "road_penalty": 0.0,
+        "snow_penalty": 0.0,
+        "total": 15.236667,
+        "warmup_penalty": 0.0
+      },
+      "R2": {
+        "base": 16.358333333333334,
+        "constructed_delay": 0.0,
+        "gust_penalty": 0.0,
+        "near_freezing_precip_penalty": 0.0,
+        "road_penalty": 0.0,
+        "snow_penalty": 0.0,
+        "total": 16.358333,
+        "warmup_penalty": 0.0
+      }
+    },
+    "reason": "R1 has lowest model cost. Added factors: none. ",
+    "reference_reason": "Only R1 avoids the constructed sustained high-load requirement.",
+    "reference_status": "route",
+    "route_id": "R1",
+    "route_set": "south_north",
+    "scenario_id": "S03",
+    "score": 2.0,
+    "status": "route",
+    "vehicle_state": "cold",
+    "weather_regime": "dry"
+  },
+  {
+    "configuration": "B",
+    "costs": {
+      "R1": {
+        "base": 15.236666666666668,
+        "constructed_delay": 0.0,
+        "gust_penalty": 0.0,
+        "near_freezing_precip_penalty": 0.0,
+        "road_penalty": 0.0,
+        "snow_penalty": 0.0,
+        "total": 15.236667,
+        "warmup_penalty": 0.0
+      }
+    },
+    "reason": "R1 has lowest model cost. Added factors: none. R2 excluded: constructed sustained high-load requirement during cold operation",
+    "reference_reason": "Only R1 avoids the constructed sustained high-load requirement.",
+    "reference_status": "route",
+    "route_id": "R1",
+    "route_set": "south_north",
+    "scenario_id": "S03",
+    "score": 2.0,
+    "status": "route",
+    "vehicle_state": "cold",
+    "weather_regime": "dry"
+  },
+  {
+    "configuration": "A",
+    "costs": {
+      "R2": {
+        "base": 18.53166666666667,
+        "constructed_delay": 0.0,
+        "gust_penalty": 0.0,
+        "near_freezing_precip_penalty": 0.0,
+        "road_penalty": 0.0,
+        "snow_penalty": 0.0,
+        "total": 18.531667,
+        "warmup_penalty": 0.0
+      }
+    },
+    "reason": "R2 has lowest model cost. Added factors: none. R1 excluded: constructed road restriction",
+    "reference_reason": "A constructed full closure rules out R1.",
+    "reference_status": "route",
+    "route_id": "R2",
+    "route_set": "cross_city",
+    "scenario_id": "S04",
+    "score": 2.0,
+    "status": "route",
+    "vehicle_state": "warm",
+    "weather_regime": "dry"
+  },
+  {
+    "configuration": "B",
+    "costs": {
+      "R2": {
+        "base": 18.53166666666667,
+        "constructed_delay": 0.0,
+        "gust_penalty": 0.0,
+        "near_freezing_precip_penalty": 0.0,
+        "road_penalty": 0.0,
+        "snow_penalty": 0.0,
+        "total": 18.531667,
+        "warmup_penalty": 0.0
+      }
+    },
+    "reason": "R2 has lowest model cost. Added factors: none. R1 excluded: constructed road restriction",
+    "reference_reason": "A constructed full closure rules out R1.",
+    "reference_status": "route",
+    "route_id": "R2",
+    "route_set": "cross_city",
+    "scenario_id": "S04",
+    "score": 2.0,
+    "status": "route",
+    "vehicle_state": "warm",
+    "weather_regime": "dry"
+  },
+  {
+    "configuration": "A",
+    "costs": {
+      "R1": {
+        "base": 14.975,
+        "constructed_delay": 3,
+        "gust_penalty": 0.0,
+        "near_freezing_precip_penalty": 0.0,
+        "road_penalty": 0.0,
+        "snow_penalty": 0.0,
+        "total": 17.975,
+        "warmup_penalty": 0.0
+      },
+      "R2": {
+        "base": 15.685,
+        "constructed_delay": 0.0,
+        "gust_penalty": 0.0,
+        "near_freezing_precip_penalty": 0.0,
+        "road_penalty": 0.0,
+        "snow_penalty": 0.0,
+        "total": 15.685,
+        "warmup_penalty": 0.0
+      }
+    },
+    "reason": "R2 has lowest model cost. Added factors: none. ",
+    "reference_reason": "Both routes are usable, but R2 avoids repeated demanding accelerations and the constructed queue.",
+    "reference_status": "route",
+    "route_id": "R2",
+    "route_set": "west_centre",
+    "scenario_id": "S05",
+    "score": 2.0,
+    "status": "route",
+    "vehicle_state": "cold",
+    "weather_regime": "dry"
+  },
+  {
+    "configuration": "B",
+    "costs": {
+      "R1": {
+        "base": 14.975,
+        "constructed_delay": 3,
+        "gust_penalty": 0.0,
+        "near_freezing_precip_penalty": 0.0,
+        "road_penalty": 0.0,
+        "snow_penalty": 0.0,
+        "total": 22.975,
+        "warmup_penalty": 5.0
+      },
+      "R2": {
+        "base": 15.685,
+        "constructed_delay": 0.0,
+        "gust_penalty": 0.0,
+        "near_freezing_precip_penalty": 0.0,
+        "road_penalty": 0.0,
+        "snow_penalty": 0.0,
+        "total": 15.685,
+        "warmup_penalty": 0.0
+      }
+    },
+    "reason": "R2 has lowest model cost. Added factors: none. ",
+    "reference_reason": "Both routes are usable, but R2 avoids repeated demanding accelerations and the constructed queue.",
+    "reference_status": "route",
+    "route_id": "R2",
+    "route_set": "west_centre",
+    "scenario_id": "S05",
+    "score": 2.0,
+    "status": "route",
+    "vehicle_state": "cold",
+    "weather_regime": "dry"
+  },
+  {
+    "configuration": "A",
+    "costs": {
+      "R1": {
+        "base": 19.15666666666667,
+        "constructed_delay": 0.0,
+        "gust_penalty": 0.0,
+        "near_freezing_precip_penalty": 0.0,
+        "road_penalty": 2.5,
+        "snow_penalty": 0.0,
+        "total": 21.656667,
+        "warmup_penalty": 0.0
+      },
+      "R2": {
+        "base": 19.485,
+        "constructed_delay": 0.0,
+        "gust_penalty": 0.0,
+        "near_freezing_precip_penalty": 0.0,
+        "road_penalty": 0.0,
+        "snow_penalty": 0.0,
+        "total": 19.485,
+        "warmup_penalty": 0.0
+      }
+    },
+    "reason": "R2 has lowest model cost. Added factors: none. ",
+    "reference_reason": "R1 remains passable but has documented-in-scenario pavement damage. Prefer R2.",
+    "reference_status": "route",
+    "route_id": "R2",
+    "route_set": "north_south",
+    "scenario_id": "S06",
+    "score": 2.0,
+    "status": "route",
+    "vehicle_state": "warm",
+    "weather_regime": "dry"
+  },
+  {
+    "configuration": "B",
+    "costs": {
+      "R1": {
+        "base": 19.15666666666667,
+        "constructed_delay": 0.0,
+        "gust_penalty": 0.0,
+        "near_freezing_precip_penalty": 0.0,
+        "road_penalty": 2.5,
+        "snow_penalty": 0.0,
+        "total": 21.656667,
+        "warmup_penalty": 0.0
+      },
+      "R2": {
+        "base": 19.485,
+        "constructed_delay": 0.0,
+        "gust_penalty": 0.0,
+        "near_freezing_precip_penalty": 0.0,
+        "road_penalty": 0.0,
+        "snow_penalty": 0.0,
+        "total": 19.485,
+        "warmup_penalty": 0.0
+      }
+    },
+    "reason": "R2 has lowest model cost. Added factors: none. ",
+    "reference_reason": "R1 remains passable but has documented-in-scenario pavement damage. Prefer R2.",
+    "reference_status": "route",
+    "route_id": "R2",
+    "route_set": "north_south",
+    "scenario_id": "S06",
+    "score": 2.0,
+    "status": "route",
+    "vehicle_state": "warm",
+    "weather_regime": "dry"
+  },
+  {
+    "configuration": "A",
+    "costs": {
+      "R1": {
+        "base": 16.995,
+        "constructed_delay": 0.0,
+        "gust_penalty": 0.0,
+        "near_freezing_precip_penalty": 0.0,
+        "road_penalty": 0.0,
+        "snow_penalty": 0.0,
+        "total": 16.995,
+        "warmup_penalty": 0.0
+      },
+      "R2": {
+        "base": 18.483333333333334,
+        "constructed_delay": 2,
+        "gust_penalty": 0.0,
+        "near_freezing_precip_penalty": 0.0,
+        "road_penalty": 1,
+        "snow_penalty": 0.0,
+        "total": 21.483333,
+        "warmup_penalty": 0.0
+      }
+    },
+    "reason": "R1 has lowest model cost. Added factors: none. ",
+    "reference_reason": "R2 has passable work-zone narrowing. R1 requires sustained high load, so the reference excludes it.",
+    "reference_status": "route",
+    "route_id": "R1",
+    "route_set": "south_east",
+    "scenario_id": "S07",
+    "score": 0.0,
+    "status": "route",
+    "vehicle_state": "cold",
+    "weather_regime": "dry"
+  },
+  {
+    "configuration": "B",
+    "costs": {
+      "R2": {
+        "base": 18.483333333333334,
+        "constructed_delay": 2,
+        "gust_penalty": 0.0,
+        "near_freezing_precip_penalty": 0.0,
+        "road_penalty": 1,
+        "snow_penalty": 0.0,
+        "total": 21.483333,
+        "warmup_penalty": 0.0
+      }
+    },
+    "reason": "R2 has lowest model cost. Added factors: constructed_delay, road_penalty. R1 excluded: constructed sustained high-load requirement during cold operation",
+    "reference_reason": "R2 has passable work-zone narrowing. R1 requires sustained high load, so the reference excludes it.",
+    "reference_status": "route",
+    "route_id": "R2",
+    "route_set": "south_east",
+    "scenario_id": "S07",
+    "score": 2.0,
+    "status": "route",
+    "vehicle_state": "cold",
+    "weather_regime": "dry"
+  },
+  {
+    "configuration": "A",
+    "costs": {
+      "R1": {
+        "base": 15.738333333333333,
+        "constructed_delay": 0.0,
+        "gust_penalty": 0.0,
+        "near_freezing_precip_penalty": 0.0,
+        "road_penalty": 0.0,
+        "snow_penalty": 0.0,
+        "total": 15.738333,
+        "warmup_penalty": 0.0
+      },
+      "R2": {
+        "base": 17.081666666666667,
+        "constructed_delay": 4,
+        "gust_penalty": 0.0,
+        "near_freezing_precip_penalty": 0.0,
+        "road_penalty": 1,
+        "snow_penalty": 0.0,
+        "total": 22.081667,
+        "warmup_penalty": 0.0
+      }
+    },
+    "reason": "R1 has lowest model cost. Added factors: none. ",
+    "reference_reason": "The stalled-vehicle incident delays R2 but does not block it. Prefer the unaffected R1.",
+    "reference_status": "route",
+    "route_id": "R1",
+    "route_set": "north_east",
+    "scenario_id": "S08",
+    "score": 2.0,
+    "status": "route",
+    "vehicle_state": "warm",
+    "weather_regime": "dry"
+  },
+  {
+    "configuration": "B",
+    "costs": {
+      "R1": {
+        "base": 15.738333333333333,
+        "constructed_delay": 0.0,
+        "gust_penalty": 0.0,
+        "near_freezing_precip_penalty": 0.0,
+        "road_penalty": 0.0,
+        "snow_penalty": 0.0,
+        "total": 15.738333,
+        "warmup_penalty": 0.0
+      },
+      "R2": {
+        "base": 17.081666666666667,
+        "constructed_delay": 4,
+        "gust_penalty": 0.0,
+        "near_freezing_precip_penalty": 0.0,
+        "road_penalty": 1,
+        "snow_penalty": 0.0,
+        "total": 22.081667,
+        "warmup_penalty": 0.0
+      }
+    },
+    "reason": "R1 has lowest model cost. Added factors: none. ",
+    "reference_reason": "The stalled-vehicle incident delays R2 but does not block it. Prefer the unaffected R1.",
+    "reference_status": "route",
+    "route_id": "R1",
+    "route_set": "north_east",
+    "scenario_id": "S08",
+    "score": 2.0,
+    "status": "route",
+    "vehicle_state": "warm",
+    "weather_regime": "dry"
+  },
+  {
+    "configuration": "A",
+    "costs": {
+      "R1": {
+        "base": 14.653333333333334,
+        "constructed_delay": 0.0,
+        "gust_penalty": 0.0,
+        "near_freezing_precip_penalty": 0.0,
+        "road_penalty": 0.0,
+        "snow_penalty": 4.0,
+        "total": 18.653333,
+        "warmup_penalty": 0.0
+      },
+      "R2": {
+        "base": 15.22,
+        "constructed_delay": 0.0,
+        "gust_penalty": 0.0,
+        "near_freezing_precip_penalty": 0.0,
+        "road_penalty": 0.0,
+        "snow_penalty": 0.0,
+        "total": 15.22,
+        "warmup_penalty": 0.0
+      }
+    },
+    "reason": "R2 has lowest model cost. Added factors: none. ",
+    "reference_reason": "R2 avoids the constructed untreated snow and the high-load requirement of R1.",
+    "reference_status": "route",
+    "route_id": "R2",
+    "route_set": "central_west",
+    "scenario_id": "S09",
+    "score": 2.0,
+    "status": "route",
+    "vehicle_state": "cold",
+    "weather_regime": "snow"
+  },
+  {
+    "configuration": "B",
+    "costs": {
+      "R2": {
+        "base": 15.22,
+        "constructed_delay": 0.0,
+        "gust_penalty": 0.0,
+        "near_freezing_precip_penalty": 0.0,
+        "road_penalty": 0.0,
+        "snow_penalty": 0.0,
+        "total": 15.22,
+        "warmup_penalty": 0.0
+      }
+    },
+    "reason": "R2 has lowest model cost. Added factors: none. R1 excluded: constructed sustained high-load requirement during cold operation",
+    "reference_reason": "R2 avoids the constructed untreated snow and the high-load requirement of R1.",
+    "reference_status": "route",
+    "route_id": "R2",
+    "route_set": "central_west",
+    "scenario_id": "S09",
+    "score": 2.0,
+    "status": "route",
+    "vehicle_state": "cold",
+    "weather_regime": "snow"
+  },
+  {
+    "configuration": "A",
+    "costs": {
+      "R1": {
+        "base": 10.356666666666666,
+        "constructed_delay": 0.0,
+        "gust_penalty": 0.0,
+        "near_freezing_precip_penalty": 0.0,
+        "road_penalty": 0.0,
+        "snow_penalty": 4.0,
+        "total": 14.356667,
+        "warmup_penalty": 0.0
+      },
+      "R2": {
+        "base": 11.610000000000001,
+        "constructed_delay": 0.0,
+        "gust_penalty": 0.0,
+        "near_freezing_precip_penalty": 0.0,
+        "road_penalty": 0.0,
+        "snow_penalty": 0.0,
+        "total": 11.61,
+        "warmup_penalty": 0.0
+      }
+    },
+    "reason": "R2 has lowest model cost. Added factors: none. ",
+    "reference_reason": "Snowfall is present. The constructed untreated surface makes R1 less suitable, but still passable.",
+    "reference_status": "route",
+    "route_id": "R2",
+    "route_set": "expo_centre",
+    "scenario_id": "S10",
+    "score": 2.0,
+    "status": "route",
+    "vehicle_state": "warm",
+    "weather_regime": "snow"
+  },
+  {
+    "configuration": "B",
+    "costs": {
+      "R1": {
+        "base": 10.356666666666666,
+        "constructed_delay": 0.0,
+        "gust_penalty": 0.0,
+        "near_freezing_precip_penalty": 0.0,
+        "road_penalty": 0.0,
+        "snow_penalty": 4.0,
+        "total": 14.356667,
+        "warmup_penalty": 0.0
+      },
+      "R2": {
+        "base": 11.610000000000001,
+        "constructed_delay": 0.0,
+        "gust_penalty": 0.0,
+        "near_freezing_precip_penalty": 0.0,
+        "road_penalty": 0.0,
+        "snow_penalty": 0.0,
+        "total": 11.61,
+        "warmup_penalty": 0.0
+      }
+    },
+    "reason": "R2 has lowest model cost. Added factors: none. ",
+    "reference_reason": "Snowfall is present. The constructed untreated surface makes R1 less suitable, but still passable.",
+    "reference_status": "route",
+    "route_id": "R2",
+    "route_set": "expo_centre",
+    "scenario_id": "S10",
+    "score": 2.0,
+    "status": "route",
+    "vehicle_state": "warm",
+    "weather_regime": "snow"
+  },
+  {
+    "configuration": "A",
+    "costs": {
+      "R1": {
+        "base": 17.061666666666667,
+        "constructed_delay": 0.0,
+        "gust_penalty": 0.0,
+        "near_freezing_precip_penalty": 0.0,
+        "road_penalty": 0.0,
+        "snow_penalty": 0.0,
+        "total": 17.061667,
+        "warmup_penalty": 0.0
+      },
+      "R2": {
+        "base": 18.53166666666667,
+        "constructed_delay": 0.0,
+        "gust_penalty": 0.0,
+        "near_freezing_precip_penalty": 0.0,
+        "road_penalty": 0.0,
+        "snow_penalty": 4.0,
+        "total": 22.531667,
+        "warmup_penalty": 0.0
+      }
+    },
+    "reason": "R1 has lowest model cost. Added factors: none. ",
+    "reference_reason": "The snow-affected R2 remains passable and is the only option without sustained high load.",
+    "reference_status": "route",
+    "route_id": "R1",
+    "route_set": "cross_city",
+    "scenario_id": "S11",
+    "score": 0.0,
+    "status": "route",
+    "vehicle_state": "cold",
+    "weather_regime": "snow"
+  },
+  {
+    "configuration": "B",
+    "costs": {
+      "R2": {
+        "base": 18.53166666666667,
+        "constructed_delay": 0.0,
+        "gust_penalty": 0.0,
+        "near_freezing_precip_penalty": 0.0,
+        "road_penalty": 0.0,
+        "snow_penalty": 4.0,
+        "total": 22.531667,
+        "warmup_penalty": 0.0
+      }
+    },
+    "reason": "R2 has lowest model cost. Added factors: snow_penalty. R1 excluded: constructed sustained high-load requirement during cold operation",
+    "reference_reason": "The snow-affected R2 remains passable and is the only option without sustained high load.",
+    "reference_status": "route",
+    "route_id": "R2",
+    "route_set": "cross_city",
+    "scenario_id": "S11",
+    "score": 2.0,
+    "status": "route",
+    "vehicle_state": "cold",
+    "weather_regime": "snow"
+  },
+  {
+    "configuration": "A",
+    "costs": {
+      "R2": {
+        "base": 15.698333333333332,
+        "constructed_delay": 0.0,
+        "gust_penalty": 0.0,
+        "near_freezing_precip_penalty": 0.0,
+        "road_penalty": 0.0,
+        "snow_penalty": 0.0,
+        "total": 15.698333,
+        "warmup_penalty": 0.0
+      }
+    },
+    "reason": "R2 has lowest model cost. Added factors: none. R1 excluded: constructed road restriction",
+    "reference_reason": "The scenario explicitly marks severe ice on R1 as impassable. Snowfall alone did not imply ice.",
+    "reference_status": "route",
+    "route_id": "R2",
+    "route_set": "west_east",
+    "scenario_id": "S12",
+    "score": 2.0,
+    "status": "route",
+    "vehicle_state": "warm",
+    "weather_regime": "snow"
+  },
+  {
+    "configuration": "B",
+    "costs": {
+      "R2": {
+        "base": 15.698333333333332,
+        "constructed_delay": 0.0,
+        "gust_penalty": 0.0,
+        "near_freezing_precip_penalty": 0.0,
+        "road_penalty": 0.0,
+        "snow_penalty": 0.0,
+        "total": 15.698333,
+        "warmup_penalty": 0.0
+      }
+    },
+    "reason": "R2 has lowest model cost. Added factors: none. R1 excluded: constructed road restriction",
+    "reference_reason": "The scenario explicitly marks severe ice on R1 as impassable. Snowfall alone did not imply ice.",
+    "reference_status": "route",
+    "route_id": "R2",
+    "route_set": "west_east",
+    "scenario_id": "S12",
+    "score": 2.0,
+    "status": "route",
+    "vehicle_state": "warm",
+    "weather_regime": "snow"
+  },
+  {
+    "configuration": "A",
+    "costs": {
+      "R1": {
+        "base": 19.15666666666667,
+        "constructed_delay": 0.0,
+        "gust_penalty": 0.0,
+        "near_freezing_precip_penalty": 0.0,
+        "road_penalty": 0.0,
+        "snow_penalty": 0.0,
+        "total": 19.156667,
+        "warmup_penalty": 0.0
+      },
+      "R2": {
+        "base": 19.485,
+        "constructed_delay": 0.0,
+        "gust_penalty": 0.0,
+        "near_freezing_precip_penalty": 0.0,
+        "road_penalty": 0.0,
+        "snow_penalty": 0.0,
+        "total": 19.485,
+        "warmup_penalty": 0.0
+      }
+    },
+    "reason": "R1 has lowest model cost. Added factors: none. ",
+    "reference_reason": "Both routes are acceptable. R2 is a similarly timed option without the constructed repeated-load demand.",
+    "reference_status": "route",
+    "route_id": "R1",
+    "route_set": "north_south",
+    "scenario_id": "S13",
+    "score": 1.0,
+    "status": "route",
+    "vehicle_state": "cold",
+    "weather_regime": "snow"
+  },
+  {
+    "configuration": "B",
+    "costs": {
+      "R1": {
+        "base": 19.15666666666667,
+        "constructed_delay": 0.0,
+        "gust_penalty": 0.0,
+        "near_freezing_precip_penalty": 0.0,
+        "road_penalty": 0.0,
+        "snow_penalty": 0.0,
+        "total": 24.156667,
+        "warmup_penalty": 5.0
+      },
+      "R2": {
+        "base": 19.485,
+        "constructed_delay": 0.0,
+        "gust_penalty": 0.0,
+        "near_freezing_precip_penalty": 0.0,
+        "road_penalty": 0.0,
+        "snow_penalty": 0.0,
+        "total": 19.485,
+        "warmup_penalty": 0.0
+      }
+    },
+    "reason": "R2 has lowest model cost. Added factors: none. ",
+    "reference_reason": "Both routes are acceptable. R2 is a similarly timed option without the constructed repeated-load demand.",
+    "reference_status": "route",
+    "route_id": "R2",
+    "route_set": "north_south",
+    "scenario_id": "S13",
+    "score": 2.0,
+    "status": "route",
+    "vehicle_state": "cold",
+    "weather_regime": "snow"
+  },
+  {
+    "configuration": "A",
+    "costs": {
+      "R1": {
+        "base": 15.236666666666668,
+        "constructed_delay": 0.0,
+        "gust_penalty": 0.0,
+        "near_freezing_precip_penalty": 0.0,
+        "road_penalty": 0.0,
+        "snow_penalty": 0.0,
+        "total": 15.236667,
+        "warmup_penalty": 0.0
+      },
+      "R2": {
+        "base": 16.358333333333334,
+        "constructed_delay": 0.0,
+        "gust_penalty": 0.0,
+        "near_freezing_precip_penalty": 0.0,
+        "road_penalty": 0.0,
+        "snow_penalty": 4.0,
+        "total": 20.358333,
+        "warmup_penalty": 0.0
+      }
+    },
+    "reason": "R1 has lowest model cost. Added factors: none. ",
+    "reference_reason": "Prefer the maintained surface assumed for R1 over R2's passable untreated surface.",
+    "reference_status": "route",
+    "route_id": "R1",
+    "route_set": "south_north",
+    "scenario_id": "S14",
+    "score": 2.0,
+    "status": "route",
+    "vehicle_state": "warm",
+    "weather_regime": "snow"
+  },
+  {
+    "configuration": "B",
+    "costs": {
+      "R1": {
+        "base": 15.236666666666668,
+        "constructed_delay": 0.0,
+        "gust_penalty": 0.0,
+        "near_freezing_precip_penalty": 0.0,
+        "road_penalty": 0.0,
+        "snow_penalty": 0.0,
+        "total": 15.236667,
+        "warmup_penalty": 0.0
+      },
+      "R2": {
+        "base": 16.358333333333334,
+        "constructed_delay": 0.0,
+        "gust_penalty": 0.0,
+        "near_freezing_precip_penalty": 0.0,
+        "road_penalty": 0.0,
+        "snow_penalty": 4.0,
+        "total": 20.358333,
+        "warmup_penalty": 0.0
+      }
+    },
+    "reason": "R1 has lowest model cost. Added factors: none. ",
+    "reference_reason": "Prefer the maintained surface assumed for R1 over R2's passable untreated surface.",
+    "reference_status": "route",
+    "route_id": "R1",
+    "route_set": "south_north",
+    "scenario_id": "S14",
+    "score": 2.0,
+    "status": "route",
+    "vehicle_state": "warm",
+    "weather_regime": "snow"
+  },
+  {
+    "configuration": "A",
+    "costs": {
+      "R1": {
+        "base": 14.975,
+        "constructed_delay": 0.0,
+        "gust_penalty": 0.0,
+        "near_freezing_precip_penalty": 0.0,
+        "road_penalty": 0.0,
+        "snow_penalty": 0.0,
+        "total": 14.975,
+        "warmup_penalty": 0.0
+      },
+      "R2": {
+        "base": 15.685,
+        "constructed_delay": 1,
+        "gust_penalty": 0.0,
+        "near_freezing_precip_penalty": 0.0,
+        "road_penalty": 2,
+        "snow_penalty": 0.0,
+        "total": 18.685,
+        "warmup_penalty": 0.0
+      }
+    },
+    "reason": "R1 has lowest model cost. Added factors: none. ",
+    "reference_reason": "R2 remains passable with reduced visibility. R1 requires sustained high load during warm-up.",
+    "reference_status": "route",
+    "route_id": "R1",
+    "route_set": "west_centre",
+    "scenario_id": "S15",
+    "score": 0.0,
+    "status": "route",
+    "vehicle_state": "cold",
+    "weather_regime": "snow"
+  },
+  {
+    "configuration": "B",
+    "costs": {
+      "R2": {
+        "base": 15.685,
+        "constructed_delay": 1,
+        "gust_penalty": 0.0,
+        "near_freezing_precip_penalty": 0.0,
+        "road_penalty": 2,
+        "snow_penalty": 0.0,
+        "total": 18.685,
+        "warmup_penalty": 0.0
+      }
+    },
+    "reason": "R2 has lowest model cost. Added factors: constructed_delay, road_penalty. R1 excluded: constructed sustained high-load requirement during cold operation",
+    "reference_reason": "R2 remains passable with reduced visibility. R1 requires sustained high load during warm-up.",
+    "reference_status": "route",
+    "route_id": "R2",
+    "route_set": "west_centre",
+    "scenario_id": "S15",
+    "score": 2.0,
+    "status": "route",
+    "vehicle_state": "cold",
+    "weather_regime": "snow"
+  },
+  {
+    "configuration": "A",
+    "costs": {},
+    "reason": "R1 excluded: constructed road restriction | R2 excluded: constructed road restriction",
+    "reference_reason": "Both routes are unavailable because of distinct constructed access hazards.",
+    "reference_status": "no_route",
+    "route_id": null,
+    "route_set": "south_east",
+    "scenario_id": "S16",
+    "score": null,
+    "status": "no_route",
+    "vehicle_state": "warm",
+    "weather_regime": "snow"
+  },
+  {
+    "configuration": "B",
+    "costs": {},
+    "reason": "R1 excluded: constructed road restriction | R2 excluded: constructed road restriction",
+    "reference_reason": "Both routes are unavailable because of distinct constructed access hazards.",
+    "reference_status": "no_route",
+    "route_id": null,
+    "route_set": "south_east",
+    "scenario_id": "S16",
+    "score": null,
+    "status": "no_route",
+    "vehicle_state": "warm",
+    "weather_regime": "snow"
+  },
+  {
+    "configuration": "A",
+    "costs": {
+      "R1": {
+        "base": 15.738333333333333,
+        "constructed_delay": 0.0,
+        "gust_penalty": 3.0,
+        "near_freezing_precip_penalty": 0.0,
+        "road_penalty": 0.0,
+        "snow_penalty": 0.0,
+        "total": 18.738333,
+        "warmup_penalty": 0.0
+      },
+      "R2": {
+        "base": 17.081666666666667,
+        "constructed_delay": 0.0,
+        "gust_penalty": 0.0,
+        "near_freezing_precip_penalty": 0.0,
+        "road_penalty": 0.0,
+        "snow_penalty": 0.0,
+        "total": 17.081667,
+        "warmup_penalty": 0.0
+      }
+    },
+    "reason": "R2 has lowest model cost. Added factors: none. ",
+    "reference_reason": "R2 avoids both the exposed corridor and the sustained high-load requirement.",
+    "reference_status": "route",
+    "route_id": "R2",
+    "route_set": "north_east",
+    "scenario_id": "S17",
+    "score": 2.0,
+    "status": "route",
+    "vehicle_state": "cold",
+    "weather_regime": "gust"
+  },
+  {
+    "configuration": "B",
+    "costs": {
+      "R2": {
+        "base": 17.081666666666667,
+        "constructed_delay": 0.0,
+        "gust_penalty": 0.0,
+        "near_freezing_precip_penalty": 0.0,
+        "road_penalty": 0.0,
+        "snow_penalty": 0.0,
+        "total": 17.081667,
+        "warmup_penalty": 0.0
+      }
+    },
+    "reason": "R2 has lowest model cost. Added factors: none. R1 excluded: constructed sustained high-load requirement during cold operation",
+    "reference_reason": "R2 avoids both the exposed corridor and the sustained high-load requirement.",
+    "reference_status": "route",
+    "route_id": "R2",
+    "route_set": "north_east",
+    "scenario_id": "S17",
+    "score": 2.0,
+    "status": "route",
+    "vehicle_state": "cold",
+    "weather_regime": "gust"
+  },
+  {
+    "configuration": "A",
+    "costs": {
+      "R1": {
+        "base": 14.653333333333334,
+        "constructed_delay": 0.0,
+        "gust_penalty": 3.0,
+        "near_freezing_precip_penalty": 0.0,
+        "road_penalty": 0.0,
+        "snow_penalty": 0.0,
+        "total": 17.653333,
+        "warmup_penalty": 0.0
+      },
+      "R2": {
+        "base": 15.22,
+        "constructed_delay": 0.0,
+        "gust_penalty": 0.0,
+        "near_freezing_precip_penalty": 0.0,
+        "road_penalty": 0.0,
+        "snow_penalty": 0.0,
+        "total": 15.22,
+        "warmup_penalty": 0.0
+      }
+    },
+    "reason": "R2 has lowest model cost. Added factors: none. ",
+    "reference_reason": "R1 is assumed exposed and passable. R2 is assumed sheltered and similar in travel time.",
+    "reference_status": "route",
+    "route_id": "R2",
+    "route_set": "central_west",
+    "scenario_id": "S18",
+    "score": 2.0,
+    "status": "route",
+    "vehicle_state": "warm",
+    "weather_regime": "gust"
+  },
+  {
+    "configuration": "B",
+    "costs": {
+      "R1": {
+        "base": 14.653333333333334,
+        "constructed_delay": 0.0,
+        "gust_penalty": 3.0,
+        "near_freezing_precip_penalty": 0.0,
+        "road_penalty": 0.0,
+        "snow_penalty": 0.0,
+        "total": 17.653333,
+        "warmup_penalty": 0.0
+      },
+      "R2": {
+        "base": 15.22,
+        "constructed_delay": 0.0,
+        "gust_penalty": 0.0,
+        "near_freezing_precip_penalty": 0.0,
+        "road_penalty": 0.0,
+        "snow_penalty": 0.0,
+        "total": 15.22,
+        "warmup_penalty": 0.0
+      }
+    },
+    "reason": "R2 has lowest model cost. Added factors: none. ",
+    "reference_reason": "R1 is assumed exposed and passable. R2 is assumed sheltered and similar in travel time.",
+    "reference_status": "route",
+    "route_id": "R2",
+    "route_set": "central_west",
+    "scenario_id": "S18",
+    "score": 2.0,
+    "status": "route",
+    "vehicle_state": "warm",
+    "weather_regime": "gust"
+  },
+  {
+    "configuration": "A",
+    "costs": {
+      "R1": {
+        "base": 10.356666666666666,
+        "constructed_delay": 0.0,
+        "gust_penalty": 0.0,
+        "near_freezing_precip_penalty": 0.0,
+        "road_penalty": 0.0,
+        "snow_penalty": 0.0,
+        "total": 10.356667,
+        "warmup_penalty": 0.0
+      },
+      "R2": {
+        "base": 11.610000000000001,
+        "constructed_delay": 0.0,
+        "gust_penalty": 3.0,
+        "near_freezing_precip_penalty": 0.0,
+        "road_penalty": 0.0,
+        "snow_penalty": 0.0,
+        "total": 14.61,
+        "warmup_penalty": 0.0
+      }
+    },
+    "reason": "R1 has lowest model cost. Added factors: none. ",
+    "reference_reason": "Only R1 avoids the sustained load constraint. It also avoids the constructed exposed corridor.",
+    "reference_status": "route",
+    "route_id": "R1",
+    "route_set": "expo_centre",
+    "scenario_id": "S19",
+    "score": 2.0,
+    "status": "route",
+    "vehicle_state": "cold",
+    "weather_regime": "gust"
+  },
+  {
+    "configuration": "B",
+    "costs": {
+      "R1": {
+        "base": 10.356666666666666,
+        "constructed_delay": 0.0,
+        "gust_penalty": 0.0,
+        "near_freezing_precip_penalty": 0.0,
+        "road_penalty": 0.0,
+        "snow_penalty": 0.0,
+        "total": 10.356667,
+        "warmup_penalty": 0.0
+      }
+    },
+    "reason": "R1 has lowest model cost. Added factors: none. R2 excluded: constructed sustained high-load requirement during cold operation",
+    "reference_reason": "Only R1 avoids the sustained load constraint. It also avoids the constructed exposed corridor.",
+    "reference_status": "route",
+    "route_id": "R1",
+    "route_set": "expo_centre",
+    "scenario_id": "S19",
+    "score": 2.0,
+    "status": "route",
+    "vehicle_state": "cold",
+    "weather_regime": "gust"
+  },
+  {
+    "configuration": "A",
+    "costs": {
+      "R1": {
+        "base": 15.388333333333332,
+        "constructed_delay": 3,
+        "gust_penalty": 0.0,
+        "near_freezing_precip_penalty": 0.0,
+        "road_penalty": 1,
+        "snow_penalty": 0.0,
+        "total": 19.388333,
+        "warmup_penalty": 0.0
+      },
+      "R2": {
+        "base": 15.698333333333332,
+        "constructed_delay": 0.0,
+        "gust_penalty": 0.0,
+        "near_freezing_precip_penalty": 0.0,
+        "road_penalty": 0.0,
+        "snow_penalty": 0.0,
+        "total": 15.698333,
+        "warmup_penalty": 0.0
+      }
+    },
+    "reason": "R2 has lowest model cost. Added factors: none. ",
+    "reference_reason": "The constructed traffic-signal fault slows R1. Both routes remain passable.",
+    "reference_status": "route",
+    "route_id": "R2",
+    "route_set": "west_east",
+    "scenario_id": "S20",
+    "score": 2.0,
+    "status": "route",
+    "vehicle_state": "warm",
+    "weather_regime": "gust"
+  },
+  {
+    "configuration": "B",
+    "costs": {
+      "R1": {
+        "base": 15.388333333333332,
+        "constructed_delay": 3,
+        "gust_penalty": 0.0,
+        "near_freezing_precip_penalty": 0.0,
+        "road_penalty": 1,
+        "snow_penalty": 0.0,
+        "total": 19.388333,
+        "warmup_penalty": 0.0
+      },
+      "R2": {
+        "base": 15.698333333333332,
+        "constructed_delay": 0.0,
+        "gust_penalty": 0.0,
+        "near_freezing_precip_penalty": 0.0,
+        "road_penalty": 0.0,
+        "snow_penalty": 0.0,
+        "total": 15.698333,
+        "warmup_penalty": 0.0
+      }
+    },
+    "reason": "R2 has lowest model cost. Added factors: none. ",
+    "reference_reason": "The constructed traffic-signal fault slows R1. Both routes remain passable.",
+    "reference_status": "route",
+    "route_id": "R2",
+    "route_set": "west_east",
+    "scenario_id": "S20",
+    "score": 2.0,
+    "status": "route",
+    "vehicle_state": "warm",
+    "weather_regime": "gust"
+  },
+  {
+    "configuration": "A",
+    "costs": {
+      "R1": {
+        "base": 17.061666666666667,
+        "constructed_delay": 0.0,
+        "gust_penalty": 0.0,
+        "near_freezing_precip_penalty": 0.0,
+        "road_penalty": 0.0,
+        "snow_penalty": 0.0,
+        "total": 17.061667,
+        "warmup_penalty": 0.0
+      },
+      "R2": {
+        "base": 18.53166666666667,
+        "constructed_delay": 2,
+        "gust_penalty": 3.0,
+        "near_freezing_precip_penalty": 0.0,
+        "road_penalty": 1,
+        "snow_penalty": 0.0,
+        "total": 24.531667,
+        "warmup_penalty": 0.0
+      }
+    },
+    "reason": "R1 has lowest model cost. Added factors: none. ",
+    "reference_reason": "R2 remains usable despite exposure and work. Only R1 requires sustained high load during warm-up.",
+    "reference_status": "route",
+    "route_id": "R1",
+    "route_set": "cross_city",
+    "scenario_id": "S21",
+    "score": 0.0,
+    "status": "route",
+    "vehicle_state": "cold",
+    "weather_regime": "gust"
+  },
+  {
+    "configuration": "B",
+    "costs": {
+      "R2": {
+        "base": 18.53166666666667,
+        "constructed_delay": 2,
+        "gust_penalty": 3.0,
+        "near_freezing_precip_penalty": 0.0,
+        "road_penalty": 1,
+        "snow_penalty": 0.0,
+        "total": 24.531667,
+        "warmup_penalty": 0.0
+      }
+    },
+    "reason": "R2 has lowest model cost. Added factors: constructed_delay, road_penalty, gust_penalty. R1 excluded: constructed sustained high-load requirement during cold operation",
+    "reference_reason": "R2 remains usable despite exposure and work. Only R1 requires sustained high load during warm-up.",
+    "reference_status": "route",
+    "route_id": "R2",
+    "route_set": "cross_city",
+    "scenario_id": "S21",
+    "score": 2.0,
+    "status": "route",
+    "vehicle_state": "cold",
+    "weather_regime": "gust"
+  },
+  {
+    "configuration": "A",
+    "costs": {
+      "R2": {
+        "base": 19.485,
+        "constructed_delay": 0.0,
+        "gust_penalty": 0.0,
+        "near_freezing_precip_penalty": 0.0,
+        "road_penalty": 0.0,
+        "snow_penalty": 0.0,
+        "total": 19.485,
+        "warmup_penalty": 0.0
+      }
+    },
+    "reason": "R2 has lowest model cost. Added factors: none. R1 excluded: constructed road restriction",
+    "reference_reason": "The case's access restriction applies to the study vehicle on R1.",
+    "reference_status": "route",
+    "route_id": "R2",
+    "route_set": "north_south",
+    "scenario_id": "S22",
+    "score": 2.0,
+    "status": "route",
+    "vehicle_state": "warm",
+    "weather_regime": "gust"
+  },
+  {
+    "configuration": "B",
+    "costs": {
+      "R2": {
+        "base": 19.485,
+        "constructed_delay": 0.0,
+        "gust_penalty": 0.0,
+        "near_freezing_precip_penalty": 0.0,
+        "road_penalty": 0.0,
+        "snow_penalty": 0.0,
+        "total": 19.485,
+        "warmup_penalty": 0.0
+      }
+    },
+    "reason": "R2 has lowest model cost. Added factors: none. R1 excluded: constructed road restriction",
+    "reference_reason": "The case's access restriction applies to the study vehicle on R1.",
+    "reference_status": "route",
+    "route_id": "R2",
+    "route_set": "north_south",
+    "scenario_id": "S22",
+    "score": 2.0,
+    "status": "route",
+    "vehicle_state": "warm",
+    "weather_regime": "gust"
+  },
+  {
+    "configuration": "A",
+    "costs": {
+      "R1": {
+        "base": 15.236666666666668,
+        "constructed_delay": 0.0,
+        "gust_penalty": 0.0,
+        "near_freezing_precip_penalty": 0.0,
+        "road_penalty": 0.0,
+        "snow_penalty": 0.0,
+        "total": 15.236667,
+        "warmup_penalty": 0.0
+      },
+      "R2": {
+        "base": 16.358333333333334,
+        "constructed_delay": 0.0,
+        "gust_penalty": 3.0,
+        "near_freezing_precip_penalty": 0.0,
+        "road_penalty": 0.0,
+        "snow_penalty": 0.0,
+        "total": 19.358333,
+        "warmup_penalty": 0.0
+      }
+    },
+    "reason": "R1 has lowest model cost. Added factors: none. ",
+    "reference_reason": "Both routes are usable. Prefer the sheltered R1 because its moderate load is avoidable by gentle driving in this case.",
+    "reference_status": "route",
+    "route_id": "R1",
+    "route_set": "south_north",
+    "scenario_id": "S23",
+    "score": 2.0,
+    "status": "route",
+    "vehicle_state": "cold",
+    "weather_regime": "gust"
+  },
+  {
+    "configuration": "B",
+    "costs": {
+      "R1": {
+        "base": 15.236666666666668,
+        "constructed_delay": 0.0,
+        "gust_penalty": 0.0,
+        "near_freezing_precip_penalty": 0.0,
+        "road_penalty": 0.0,
+        "snow_penalty": 0.0,
+        "total": 20.236667,
+        "warmup_penalty": 5.0
+      },
+      "R2": {
+        "base": 16.358333333333334,
+        "constructed_delay": 0.0,
+        "gust_penalty": 3.0,
+        "near_freezing_precip_penalty": 0.0,
+        "road_penalty": 0.0,
+        "snow_penalty": 0.0,
+        "total": 19.358333,
+        "warmup_penalty": 0.0
+      }
+    },
+    "reason": "R2 has lowest model cost. Added factors: gust_penalty. ",
+    "reference_reason": "Both routes are usable. Prefer the sheltered R1 because its moderate load is avoidable by gentle driving in this case.",
+    "reference_status": "route",
+    "route_id": "R2",
+    "route_set": "south_north",
+    "scenario_id": "S23",
+    "score": 1.0,
+    "status": "route",
+    "vehicle_state": "cold",
+    "weather_regime": "gust"
+  },
+  {
+    "configuration": "A",
+    "costs": {
+      "R1": {
+        "base": 14.975,
+        "constructed_delay": 0.0,
+        "gust_penalty": 0.0,
+        "near_freezing_precip_penalty": 0.0,
+        "road_penalty": 0.0,
+        "snow_penalty": 0.0,
+        "total": 14.975,
+        "warmup_penalty": 0.0
+      },
+      "R2": {
+        "base": 15.685,
+        "constructed_delay": 0.0,
+        "gust_penalty": 0.0,
+        "near_freezing_precip_penalty": 0.0,
+        "road_penalty": 0.0,
+        "snow_penalty": 0.0,
+        "total": 15.685,
+        "warmup_penalty": 0.0
+      }
+    },
+    "reason": "R1 has lowest model cost. Added factors: none. ",
+    "reference_reason": "Both corridors are sheltered by case assumption and modelled travel times are within one minute.",
+    "reference_status": "route",
+    "route_id": "R1",
+    "route_set": "west_centre",
+    "scenario_id": "S24",
+    "score": 2.0,
+    "status": "route",
+    "vehicle_state": "warm",
+    "weather_regime": "gust"
+  },
+  {
+    "configuration": "B",
+    "costs": {
+      "R1": {
+        "base": 14.975,
+        "constructed_delay": 0.0,
+        "gust_penalty": 0.0,
+        "near_freezing_precip_penalty": 0.0,
+        "road_penalty": 0.0,
+        "snow_penalty": 0.0,
+        "total": 14.975,
+        "warmup_penalty": 0.0
+      },
+      "R2": {
+        "base": 15.685,
+        "constructed_delay": 0.0,
+        "gust_penalty": 0.0,
+        "near_freezing_precip_penalty": 0.0,
+        "road_penalty": 0.0,
+        "snow_penalty": 0.0,
+        "total": 15.685,
+        "warmup_penalty": 0.0
+      }
+    },
+    "reason": "R1 has lowest model cost. Added factors: none. ",
+    "reference_reason": "Both corridors are sheltered by case assumption and modelled travel times are within one minute.",
+    "reference_status": "route",
+    "route_id": "R1",
+    "route_set": "west_centre",
+    "scenario_id": "S24",
+    "score": 2.0,
+    "status": "route",
+    "vehicle_state": "warm",
+    "weather_regime": "gust"
+  },
+  {
+    "configuration": "A",
+    "costs": {
+      "R1": {
+        "base": 14.653333333333334,
+        "constructed_delay": 0.0,
+        "gust_penalty": 0.0,
+        "near_freezing_precip_penalty": 0.0,
+        "road_penalty": 0.0,
+        "snow_penalty": 0.0,
+        "total": 14.653333,
+        "warmup_penalty": 0.0
+      },
+      "R2": {
+        "base": 15.22,
+        "constructed_delay": 0.0,
+        "gust_penalty": 0.0,
+        "near_freezing_precip_penalty": 0.0,
+        "road_penalty": 0.0,
+        "snow_penalty": 0.0,
+        "total": 15.22,
+        "warmup_penalty": 0.0
+      }
+    },
+    "reason": "R1 has lowest model cost. Added factors: none. ",
+    "reference_reason": "Telemetry intentionally withheld. No full-scenario reference can be established.",
+    "reference_status": "missing_reference",
+    "route_id": "R1",
+    "route_set": "central_west",
+    "scenario_id": "S25",
+    "score": null,
+    "status": "route",
+    "vehicle_state": "withheld",
+    "weather_regime": "dry"
+  },
+  {
+    "configuration": "B",
+    "costs": {},
+    "reason": "Required vehicle-condition input unavailable",
+    "reference_reason": "Telemetry intentionally withheld. No full-scenario reference can be established.",
+    "reference_status": "missing_reference",
+    "route_id": null,
+    "route_set": "central_west",
+    "scenario_id": "S25",
+    "score": null,
+    "status": "insufficient_information",
+    "vehicle_state": "withheld",
+    "weather_regime": "dry"
+  },
+  {
+    "configuration": "A",
+    "costs": {},
+    "reason": "Required weather or road status unavailable",
+    "reference_reason": "Weather intentionally withheld. No full-scenario reference can be established.",
+    "reference_status": "missing_reference",
+    "route_id": null,
+    "route_set": "north_east",
+    "scenario_id": "S26",
+    "score": null,
+    "status": "insufficient_information",
+    "vehicle_state": "warm",
+    "weather_regime": "missing"
+  },
+  {
+    "configuration": "B",
+    "costs": {},
+    "reason": "Required weather or road status unavailable",
+    "reference_reason": "Weather intentionally withheld. No full-scenario reference can be established.",
+    "reference_status": "missing_reference",
+    "route_id": null,
+    "route_set": "north_east",
+    "scenario_id": "S26",
+    "score": null,
+    "status": "insufficient_information",
+    "vehicle_state": "warm",
+    "weather_regime": "missing"
+  },
+  {
+    "configuration": "A",
+    "costs": {},
+    "reason": "Required weather or road status unavailable",
+    "reference_reason": "Critical road status intentionally withheld. Unknown is not treated as safe.",
+    "reference_status": "missing_reference",
+    "route_id": null,
+    "route_set": "west_east",
+    "scenario_id": "S27",
+    "score": null,
+    "status": "insufficient_information",
+    "vehicle_state": "warm",
+    "weather_regime": "dry"
+  },
+  {
+    "configuration": "B",
+    "costs": {},
+    "reason": "Required weather or road status unavailable",
+    "reference_reason": "Critical road status intentionally withheld. Unknown is not treated as safe.",
+    "reference_status": "missing_reference",
+    "route_id": null,
+    "route_set": "west_east",
+    "scenario_id": "S27",
+    "score": null,
+    "status": "insufficient_information",
+    "vehicle_state": "warm",
+    "weather_regime": "dry"
+  },
+  {
+    "configuration": "A",
+    "costs": {},
+    "reason": "R1 excluded: constructed road restriction | R2 excluded: constructed road restriction",
+    "reference_reason": "Both routes are blocked by the constructed restrictions.",
+    "reference_status": "no_route",
+    "route_id": null,
+    "route_set": "expo_centre",
+    "scenario_id": "S28",
+    "score": null,
+    "status": "no_route",
+    "vehicle_state": "warm",
+    "weather_regime": "dry"
+  },
+  {
+    "configuration": "B",
+    "costs": {},
+    "reason": "R1 excluded: constructed road restriction | R2 excluded: constructed road restriction",
+    "reference_reason": "Both routes are blocked by the constructed restrictions.",
+    "reference_status": "no_route",
+    "route_id": null,
+    "route_set": "expo_centre",
+    "scenario_id": "S28",
+    "score": null,
+    "status": "no_route",
+    "vehicle_state": "warm",
+    "weather_regime": "dry"
+  }
+]
