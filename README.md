@@ -112,6 +112,9 @@ The cleaner hashes CSV bytes, screens duplicate and measurement-error files, val
 
 ## AI Use Statement
 
-[To be completed by authors]
+## AI Use Statement
+
+OpenAI ChatGPT supported requirements drafting, technical-document structure, prototype code and test preparation, diagrams, consistency checks, and English grammar and spelling. The report combines that assistance with the supplied notebook, repository, reference data and team execution evidence. The authors remain responsible for source accuracy, code understanding, verification and final submission. Key prompts and affected work are recorded in the accompanying docs/ai-log.md, which must be committed to the submission repository.
+
 
 Key prompts are retained in [docs/ai-log.md](docs/ai-log.md).
